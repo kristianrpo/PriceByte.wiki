@@ -20,18 +20,23 @@ Based on this code (Colab Notebook[0]), made by us, here is a short explanation 
 Here is an example of the Results with their respective labels numbers 0,1 … 4.
 
 Statistic 0
+
 ![Statistic_0](https://i.imgur.com/NesLv9w.png)
 
 Statistic 1
+
 ![Statistic_1](https://i.imgur.com/fxrmbde.png)
 
 Statistic 2
+
 ![Statistic_2](https://i.imgur.com/I9Rz1NR.png)
 
 Statistic 3
+
 ![Statistic_3](https://i.imgur.com/RZIfQWm.png)
 
 Statistic 4
+
 ![Statistic_4](https://i.imgur.com/VRQfplJ.png)
 
 In addition, there are informational resources that demonstrate and detail the various characteristics and factors that contribute to the complexity that users encounter when making purchases of technological products with the aim of supporting and contextualizing the information gathered as a problem of greater scope.
