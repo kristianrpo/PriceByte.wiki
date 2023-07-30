@@ -46,5 +46,5 @@ In addition, there are informational resources that demonstrate and detail the v
 ![MOSCOW](https://i.imgur.com/XJFXUpp.png)
 
 # References
-- [0] Google Colaboratoy. [Colab](https://colab.research.google.com)
+- [0] Google Colaboratoy. [Colab](https://colab.research.google.com).  (Access date: 28/07/2023)
 - [1] Mark Rafferty. ["10 Reasons Why Shopping Online Is Difficult."](https://www.linkedin.com/pulse/10-reasons-shopping-online-difficult-mark-rafferty/) LinkedIn. (Access date: 28/07/2023).
