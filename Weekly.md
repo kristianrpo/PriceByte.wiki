@@ -2,7 +2,7 @@
 
 ### Week of July 28 through August 3
 
-#### What did I do last week?
+**What did I do last week?**
 
 During the past week, I actively contributed to Sprint 0, focusing on crucial project-starting elements. Here's a summary of my contributions:
 
@@ -11,11 +11,11 @@ During the past week, I actively contributed to Sprint 0, focusing on crucial pr
 3. Gathered and analyzed data from survey responses to understand the problem the platform aims to solve.
 4. Defined essential features and specifications for the program.
 
-#### What am I going to do this week?
+**What am I going to do this week?**
 
 This week, I'm going to work on the first sprint's documentation and create a sketch of the platform that will be used by the group to determine what the needs of consumers and clients are.
 
-#### Are there any obstacle in the way ?
+**Are there any obstacle in the way ?**
 
 Yes, there may be some obstacles in the way. For instance, it may be challenging to pinpoint the exact needs of the customer and how to address them. It may also prove challenging to ensure that the platform is appealing to all team members and that the customer will find it comfortable.
 
