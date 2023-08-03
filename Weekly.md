@@ -22,3 +22,17 @@ Yes, there may be some obstacles in the way. For instance, it may be challenging
 # Nicolás Hurtado
 
 # Kristian Restrepo Osorio
+
+### Week of July 28 through August 3
+
+**What have you planned for this week?**
+
+1. Create a survey to verify if people consider the action of searching for technological products as a problem, and from this, validate the importance of our product.
+2. Create a Python program that, based on the survey responses, generates a pie chart with the data obtained from each of the proposed questions.
+3. Contribute to the creation of the product vision board.
+4. Contribute to the creation of requirements in MOSCOW.
+5. Work on a prototype idea (#1) to decide with the team the "skeleton" of the product design.
+
+**Are you facing any problem or issues?**
+
+I used to find it difficult to think of realistic requirements that would meet user needs, but by talking to the team and discussing opinions, I am now clear on what our product needs.
