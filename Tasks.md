@@ -2,7 +2,7 @@
 Is a product for people who have to search for products based on a given description through text and comparisons. It is called PriceByte and is a web application that will allow to search products in a catalogue using natural language processing (NLP), comparisons and filters. Unlike looking for a product in a web, our product saves time and effort, because instead of going into physical stores and asking for that several times, people are able to find a product in a online store catalogue fast and easy.
 
 # Product Vision Board
-![Product Vision Board](https://i.imgur.com/iL8MB9c.png)
+![Product Vision Board](https://imgur.com/yzSQMAu)
 
 # Information analysis
 To ensure the accuracy of the issue at hand, a survey was conducted among 129 individuals representing diverse social groups. The survey specifically aimed to understand the difficulties people face when making purchases based on the feedback of other users, with a particular focus on price considerations and the availability of options. The survey findings revealed that many respondents expressed feelings of uncertainty and being overwhelmed by the numerous price variations and extensive choices. Additionally, a common concern highlighted by participants was the substantial amount of time required to research a single product. Moreover, participants raised the potential issue of a page presented as a catalog for making purchases, which could lead to unnecessary expenditures of both time and money.
@@ -43,7 +43,7 @@ In addition, there are informational resources that demonstrate and detail the v
 - ["10 Reasons Why Shopping Online Is Difficult."](https://www.linkedin.com/pulse/10-reasons-shopping-online-difficult-mark-rafferty/)[1]
 
 # MOSCOW
-![MOSCOW](https://i.imgur.com/XJFXUpp.png)
+![MOSCOW](https://imgur.com/SH7tNB6)
 
 # References
 - [0] Google Colaboratoy. [Colab](https://colab.research.google.com).  (Access date: 28/07/2023)
