@@ -2,6 +2,14 @@
 
 ### Week of July 28 through August 3
 
+**What am I going to do this week?**
+I'm going to gather data this week on the issue we need to tackle. Because of a survey, I will also begin the paperwork needed by the Sprint 0, such as the vision, product vision board, and MOSCOW.
+
+**Is there any obstacle in the way ?**
+The challenge for the week is that since we did nothing the previous week, it won't be possible to answer all of the weekly's questions.
+
+### Week of August 4 through August 10
+
 **What did I do last week?**
 
 During the past week, I actively contributed to Sprint 0, focusing on crucial project-starting elements. Here's a summary of my contributions:
@@ -15,7 +23,7 @@ During the past week, I actively contributed to Sprint 0, focusing on crucial pr
 
 This week, I'm going to work on the first sprint's documentation and create a sketch of the platform that will be used by the group to determine what the needs of consumers and clients are.
 
-**Are there any obstacle in the way ?**
+**Is there any obstacle in the way ?**
 
 Yes, there may be some obstacles in the way. For instance, it may be challenging to pinpoint the exact needs of the customer and how to address them. It may also prove challenging to ensure that the platform is appealing to all team members and that the customer will find it comfortable.
 
@@ -30,7 +38,7 @@ Yes, there may be some obstacles in the way. For instance, it may be challenging
 - Utilization of different tools for the product name.
 - Contribution to the MOSCOW method, with an emphasis on "SHOULD-COULD" categories.
 
-**Are there any obstacles in the way?**
+**Is there any obstacles in the way?**
 
 - Yes, the obstacle is to create the prototype, taking into account all the necessities and requirements we need. Also, we need to agree and unite the best elements from each prototype.
 
