@@ -21,6 +21,23 @@ Yes, there may be some obstacles in the way. For instance, it may be challenging
 
 # Nicolás Hurtado
 
+### Week of July 28 through August 3
+
+**What did I do last week?**
+
+- Contribution to the Product Vision Board, with an emphasis on functionalities.
+- Utilization of different tools for the product name.
+- Contribution to the MOSCOW method, with an emphasis on "SHOULD-COULD" categories.
+
+**What am I going to do this week?**
+
+- I'm going to work on the #2 prototype of the product. In the next meeting, we are going to compare the three prototypes and select the best features from each.
+
+**Are there any obstacles in the way?**
+
+- Yes, the obstacle is to create the prototype, taking into account all the necessities and requirements we need. Also, we need to agree and unite the best elements from each prototype.
+
+
 # Kristian Restrepo Osorio
 
 ### Week of July 28 through August 3
