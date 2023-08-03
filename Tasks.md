@@ -43,7 +43,7 @@ In addition, there are informational resources that demonstrate and detail the v
 - ["10 Reasons Why Shopping Online Is Difficult."](https://www.linkedin.com/pulse/10-reasons-shopping-online-difficult-mark-rafferty/)[1]
 
 # MOSCOW
-![MOSCOW](https://imgur.com/SH7tNB6)
+![MOSCOW](https://imgur.com/a/qhlhzh7)
 
 # References
 - [0] Google Colaboratoy. [Colab](https://colab.research.google.com).  (Access date: 28/07/2023)
