@@ -42,6 +42,23 @@ Yes, there may be some obstacles in the way. For instance, it may be challenging
 
 - Yes, the obstacle is to create the prototype, taking into account all the necessities and requirements we need. Also, we need to agree and unite the best elements from each prototype.
 
+### Week of August 4 through August 10
+
+**What did i do last week?**
+
+- Contributed in the Product Vision Board with the functionalities and the vision
+- I Worked in the selection of the product name
+- Defined some specifications and functionalities the program has
+- Assisted in the analysis of the data taken from the surveys
+
+**What am I going to do this week?**
+
+I will work in completing the sprint’s documentation, start thinking in some functional requirements, and i will start working in the architecture of the platform
+
+**Is there any obstacles in the way?**
+
+I will encounter obstacles when creating the architecture of the platform, it can be challenging creating it comfortable to work with and keeping in mind it must perform according to the requirements and needs
+
 
 # Kristian Restrepo Osorio
 
