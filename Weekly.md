@@ -64,7 +64,7 @@ I will encounter obstacles when creating the architecture of the platform, it ca
 
 ### Week of July 28 through August 3
 
-**What have you planned for this week?**
+**What am I going to do this week?**
 
 1. Create a survey to verify if people consider the action of searching for technological products as a problem, and from this, validate the importance of our product.
 2. Create a Python program that, based on the survey responses, generates a pie chart with the data obtained from each of the proposed questions.
@@ -72,6 +72,22 @@ I will encounter obstacles when creating the architecture of the platform, it ca
 4. Contribute to the creation of requirements in MOSCOW.
 5. Work on a prototype idea (#1) to decide with the team the "skeleton" of the product design.
 
-**Are you facing any problem or issues?**
+**Are there any obstacles in the way?**
 
 I used to find it difficult to think of realistic requirements that would meet user needs, but by talking to the team and discussing opinions, I am now clear on what our product needs.
+
+### Week of August 4 through August 10
+
+**What did i do last week?**
+
+Last week, I accomplished the following tasks: firstly, I designed and published a survey to assess the significance of our product, and we received an impressive 129 responses. Secondly, I developed a Python program to analyze the survey data and generate informative graphs. Thirdly, I successfully designed a prototype for the web application. Finally, I actively contributed to the development of both the MOSCOW (Must-Have, Should-Have, Could-Have, and Won't-Have) prioritization technique and the Product Vision Board.
+
+**What am I going to do this week?**
+
+This week, I will be working on the product scope description (point 1.2 of deliverable #1), the product functions (point 1.3.2 of deliverable #1), the design constraints of the product (point 3.6 of deliverable #1), the functional requirements (point 3.2 of deliverable #1), and the domain model.
+
+**Are there any obstacles in the way?**
+
+Yes, mainly the definition of the 20 functional requirements is the primary challenge for me. I often find myself confusing them with the non-functional requirements. However, with more information and a lot of concentration, I am confident that I can easily overcome this issue.
+
+
