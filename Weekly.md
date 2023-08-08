@@ -53,11 +53,11 @@ Yes, there may be some obstacles in the way. For instance, it may be challenging
 
 **What am I going to do this week?**
 
-I will work in completing the sprint’s documentation, start thinking in some functional requirements, and i will start working in the architecture of the platform
+I will work in completing the sprint’s documentation, also i am working documenting limitations, logical database requirements, external interfaces, purpose and user characteristics 
 
 **Is there any obstacles in the way?**
 
-I will encounter obstacles when creating the architecture of the platform, it can be challenging creating it comfortable to work with and keeping in mind it must perform according to the requirements and needs
+I will encounter obstacles when documenting aspects like limitations, logical database requirements and external interfaces, it can be challenging think in possible limitations, and requirements of the database because i have to consider some aspects like the performance and accessibility, also including all the external interfaces and interactions that the application will have. 
 
 
 # Kristian Restrepo Osorio
