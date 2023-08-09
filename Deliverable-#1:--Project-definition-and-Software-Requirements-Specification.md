@@ -1,4 +1,4 @@
-# 1. Induction
+# 1. Introduction
 ### 1.2 Scope
 PriceByte is a web application that will use natural language processing (NLP), comparisons and filters, among other functions, to allow users to search for products by name directly or based on a description given through text. The web application will allow users to search for a specific product or enter a description of the product they are looking for. This description will be processed with NLP to understand the customer's intent and generate the corresponding search.
 
