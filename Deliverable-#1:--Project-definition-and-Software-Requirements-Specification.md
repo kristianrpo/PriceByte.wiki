@@ -44,8 +44,8 @@ And as for restrictions/limitations:
 16. The system could make custom notifications.
 17. The system could offer a price tracking function.
 18. The system could have a trend tracking system to all users.
-19. The system could have information about the availability of a product. 
-20.The system could have a calendar of “comming out features”.
+19. The system could have information about the availability of a product.
+20. The system could have a calendar of “comming out features”.
 
 ### 3.6. Design constraints
 - The system must be a web application developed in HTML, CSS, JS, Python and Django.
