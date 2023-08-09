@@ -8,6 +8,34 @@ PriceByte will streamline the process of finding technology products for users. 
 The above statement is consistent with similar statements in higher level specifications, such as the system requirements specification, modeling, etc. Where the functionality of the product and its algorithm to compare different types of technology products on the platform is further established, ensuring security and a pleasant experience for the parties involved.
 
 ### 1.3 Product Overview
+
+#### 1.3.1 Product Perspective
+The product, which is a price comparison and product recommendation system for a specific mall, interacts within a larger system that includes both the digital environment and the physical mall infrastructure. The primary goal of this product is to provide users with the ability to compare prices of different products within the mall, apply filters to search for specific items, and receive personalized recommendations based on their preferences.
+
+- **System Interfaces:**
+The product interfaces with the mall's database, which stores information about various products, their prices, locations within the mall, and other relevant details. It also interfaces with external data sources, possibly to retrieve updated product information and prices. Additionally, the product might integrate with the mall's inventory management system to ensure accurate real-time data.
+
+- **User Interfaces:**
+The user interface involves a web or mobile application that users interact with. This interface enables users to input their search criteria, view price comparisons, apply filters, and receive recommendations. The user interface should be intuitive, responsive, and user-friendly, catering to a diverse range of users.
+
+- **Hardware Interfaces:**
+The product relies on hardware components such as servers to host the application, databases to store information, and possibly IoT devices within the mall to track user locations or gather real-time inventory data.
+
+- **Software Interfaces:**
+The product interacts with various software components, including the mall's database management system, data retrieval services, and any external APIs used for gathering product information or comparing prices.
+
+- **Communications Interfaces:**
+The product communicates with the mall's network infrastructure to access the central database and other external data sources. It might also use APIs to communicate with third-party systems for additional data or services.
+
+- **Memory:**
+The system needs memory resources to store user preferences, search history, and product details. This data can be stored temporarily in volatile memory or in more persistent storage such as databases.
+
+- **Operations:**
+The software performs operations such as searching for products, comparing prices, processing filters, and generating recommendations. It should handle these operations efficiently to provide a seamless user experience.
+
+- **Site Adaptation Requirements:**
+Depending on the specific mall's layout and infrastructure, the software might need to be adapted to handle different store arrangements, physical layouts, and the potential inclusion of new stores or product categories. The software should be flexible enough to adapt to changes within the mall environment.
+
 #### 1.3.2 Functions
 The web application has several main functionalities, each of which enhances the experience of the customer and the seller, generating the expected product. These functionalities are accompanied by certain conditions and limitations. The main functionalities are detailed below:
 - **Natural Language Processing (NLP)**: PriceByte uses advanced NLP algorithms to interpret user input, allowing them to search for products with a product description, this capability allows for an easier and more intuitive product search experience.
@@ -27,6 +55,47 @@ And as for restrictions/limitations:
 - The performance of natural language processing in the web application depends on the quality of the text provided by the client.
 - The web application is limited only to providing information on the products registered in the application, not external to them.
 - The web application does not assume responsibility for possible problems in the purchase process or the quality of the product, as it only provides useful information and the responsibility lies with the seller.
+
+### 1.4. Definitions:
+**Abbreviations and acronyms:**
+
+API stands for application programming interface.
+
+Internet of Things (IoT)
+
+Software Requirements Specification (SRS)
+
+
+
+**Technology Ideas:**
+
+1. **Application Programming Interface (API):** An assortment of protocols, procedures, and instruments that permit communication between various software programs. In the project's environment, APIs might be used to get recommendations from other sources, compare costs, and access product information.
+
+
+
+2. **Filter:** A set of standards used to whittle down product listings or search results based on user preferences. Users can utilize filters to focus their product search on characteristics like brand, category, price range, and more.
+
+
+
+3. **Hardware Interfaces:** The connections and exchanges that take place between a software program and the actual hardware parts. Hardware interfaces in this project may include connections
+4. Internet of Things (IoT): A network of linked physical objects that are equipped with sensors and software to share data. IoT devices at the mall could offer real-time information on product availability and location in the context of the project.
+
+
+
+5. **Price comparison:** The process of examining the costs of the same item at other mall retailers. This comparison is made easier by the software application, which also shows the user the results.
+
+
+
+A customised proposal sent to users based on their interests, search history, and browsing habits is called a "product recommendation." The system creates recommendations based on the user's interests using algorithms.
+
+
+
+6. **Search Criteria:** The user-provided criteria and phrases used to start a search for particular products. The
+
+7. **Software Interfaces:** The connections and exchanges that take place between various software parts of the system. Software interfaces in the project make it possible for the user interface, database, external data sources, and APIs to communicate with one another.
+
+8. **User Interface (UI):** The visual interface and buttons that let users interact with software programs. Users can enter search criteria, check pricing comparisons, use filters, and get suggestions through the project's user interface.
+
 
 # 3. Specific requirements
 ### 3.2. Functions
@@ -50,6 +119,53 @@ And as for restrictions/limitations:
 18. The system could have a trend tracking system to all users.
 19. The system could have information about the availability of a product.
 20. The system could have a calendar of “comming out features”.
+
+
+### 3.3. Usability Requirements
+
+1. **Effectiveness Requirement:**
+   The software system must ensure that at least 90% of users can successfully complete a product search and price comparison within two minutes of initiating a search, across different product categories and filters.
+
+2. **Efficiency Requirement:**
+   The software system should allow users to apply and adjust filters intuitively. Users should be able to modify filter settings and reapply them without more than five interactions (clicks or taps) on average.
+
+3. **Satisfaction Requirement:**
+   User satisfaction surveys should consistently yield a score of at least 4.2 out of 5 in terms of ease of use, visual appeal, and overall satisfaction with the system's recommendation accuracy.
+
+4. **Contextual Adaptability Requirement:**
+ The system should ensure optimal readability and usability on various screen sizes and resolutions.
+
+5. **Error Handling and Recovery Requirement:**
+   The software should provide clear and informative error messages whenever a user enters incorrect search criteria or experiences a connectivity issue. The error messages should guide users on how to correct the issue and continue using the system seamlessly.
+
+
+6. **Response Time Requirement:**
+   The software system should ensure that 90% of search queries and actions, such as applying filters or viewing recommendations, are responded to within 3 seconds of user interaction.
+
+7. **Navigation and Orientation Requirement:**
+    Users should be able to easily navigate back to previous screens or steps within the application using a consistent and intuitive navigation structure, reducing the risk of user disorientation.
+
+### 3.4. Performance Requirements
+
+
+1. **Simultaneous User Support Requirement:**
+   The software system should accommodate at least 50 simultaneous users interacting with the system at any given time.
+
+2. **Data Handling Requirement:**
+   The software system must handle a diverse range of product information, including text, images, and pricing data. It should support a minimum of 1,000 distinct product listings.
+
+
+3. **Transaction Processing Requirement:**
+   The system must handle a minimum of 100 search queries, product comparisons per minute during normal workload conditions.
+
+
+4. **Peak User Load Requirement:**
+   The system should be designed to handle a surge in user activity during promotional events, aiming to accommodate a 50% increase in simultaneous users compared to regular usage patterns.
+
+5. **Data Synchronization Requirement:**
+When fetching real-time data from IoT devices within the mall, the system should update product availability and location information within 2 minutes of the change occurring.
+
+
 
 ### 3.6. Design constraints
 - The system must be a web application developed in HTML, CSS, JS, Python and Django.
