@@ -16,10 +16,12 @@ The web application has several main functionalities, each of which enhances the
 - **Product Comparison**: The web application allows customers to compare different products based on various attributes, such as features, prices, reviews, etc. This feature enables informed product selection decisions.
 - **Filters**: PriceByte offers the ability to apply filters based on specific criteria, such as price ranges, brand, ratings, etc. This functionality helps customers refine their search results according to their preferences.
 - **Registration and login for customers and sellers**: PriceByte allows customers to have an account on the web application to give feedback to people about the quality of certain products and so on in the review system, in addition to being able to store the product searches that he/she performs. On the other hand, the seller of the product can give a greater scope to what he sells and also check the quality of their products and the number of people who have reviewed them.
+
 In terms of capabilities, we have to:
 - The web application must have scalable capabilities to handle the increase in search requests, as well as the increase in sellers registering products on the platform, while maintaining a seamless user experience.
 - The web application must have the ability to adapt to different mobile devices without losing essential content.
 - The web application must have strong security measures in place to protect user data and ensure the privacy of sensitive information during searches and comparisons.
+
 And as for restrictions/limitations: 
 - The performance of the web application depends on the continuous update in the database on the information it contains (product availability).
 - The performance of natural language processing in the web application depends on the quality of the text provided by the client.
