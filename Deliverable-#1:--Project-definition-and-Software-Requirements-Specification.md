@@ -1,4 +1,8 @@
 # 1. Introduction
+
+### 1.1 Purpose
+The purpose of the software is to improve, make it easier and more efficient to search for products in a web page
+
 ### 1.2 Scope
 PriceByte is a web application that will use natural language processing (NLP), comparisons and filters, among other functions, to allow users to search for products by name directly or based on a description given through text. The web application will allow users to search for a specific product or enter a description of the product they are looking for. This description will be processed with NLP to understand the customer's intent and generate the corresponding search.
 
@@ -56,6 +60,24 @@ And as for restrictions/limitations:
 - The web application is limited only to providing information on the products registered in the application, not external to them.
 - The web application does not assume responsibility for possible problems in the purchase process or the quality of the product, as it only provides useful information and the responsibility lies with the seller.
 
+#### 1.3.3 User Characteristics
+
+The main characteristic of our users is being consumers, this covers several ranges of ages, mainly teens and adults with an medium-hight educational level, this based in the purchasing power and the needing to buy online, our users have an intermediate-high experience buying online but mostly with no technical knowledge about shopping and web. Our user profile is a  common person (teen/adult) looking for a product (Specific or just searching what to buy), it can be frequently or once in a while.
+
+#### 1.3.4 Limitations
+
+Some limitations we have encountered are: 
+
+- Product labeling: To the correct performance of the model, the products need to be labeled with several categories to more accuracy in the results and this manual labeling can be a limitation
+- The Performance of the model: Talking about the model is necessary to consider limitations like:
+    - The computing capacity
+    - Limited interaction between the input and the model
+    - Appropriate training of the model
+    - Processing inputs: The model has to interpret different types of writings, errors, explanations etc, we are considering that the model assumes be able to understand various types of products explanations
+- Lack of product information: No enough information given by the owner in the product description, images uploaded, uses and prices
+- Compatibility with devices and browsers
+- Constant internet connection
+
 ### 1.4. Definitions:
 **Abbreviations and acronyms:**
 
@@ -98,6 +120,35 @@ A customised proposal sent to users based on their interests, search history, an
 
 
 # 3. Specific requirements
+
+### 3.1 External interface
+
+- **Name of item:** Product Database
+- **Description of purpose:** Database to store the products to show in the store
+- **Source of input or destination of output**: Inputs of the administrator to add, delete or edit, and output showing the products in the web page
+- **Valid range, accuracy, tolerance:** Depends on the type of data
+- **Units of measure:** Price, size and type
+- **Timing:** It is updated real-time
+- **Relationships to other inputs/outputs:** Administrator interface, store’s user interface
+- **Screen formats:** Interface that allows to add or editing products characteristics
+- **Window Format:** Organized into categories, it will apear to the user in format; image and a description
+- **Data formats:** Database structure
+- **Commands Formats:** Actions like add, delete and edit product
+- **Endmessages:** “Added successfully” / “Updated successfully”
+
+- **Name of item:** AI-Model
+- **Description of purpose:** NLP model able to interpret text inputs and generate a search for that description given
+- **Source of input or destination of output**: Recibes the input from the user and provides information to the database to retrieve the matching products
+- **Valid range, accuracy, tolerance:** Depends on the complexity of the queries and the model capacities
+- **Units of measure:** N/A
+- **Timing:** It process real-time queries
+- **Relationships to other inputs/outputs:** Connected with the user’s interface and with the database
+- **Screen formats:** N/A
+- **Window Format:** N/A
+- **Data formats:** Text Data
+- **Commands Formats:** The model converts an input into a database search queries
+- **Endmessages:** Not necessary, it generates a search immediately
+
 ### 3.2. Functions
 1. If a client wants to find a product, then the system shall help him/her by means of filters and AI.
 2. The system shall provide the client with the ability to compare products.
@@ -164,6 +215,50 @@ A customised proposal sent to users based on their interests, search history, an
 
 5. **Data Synchronization Requirement:**
 When fetching real-time data from IoT devices within the mall, the system should update product availability and location information within 2 minutes of the change occurring.
+
+### 3.5 Logical Database requirements
+
+Types of information: 
+
+- Seller’s information (Name of the company, email, Password, Phone number, address, local number, DNI)
+- User information (Name, last name, birthdate, email, password)
+- Admin Information (Name, email, password)
+- Product Information (Product name, image, categories, description, distributed by, price, Quantity, comments, code, rating)
+
+Frequency of use:
+
+- Seller’s information → it will be used each time the seller authenticates
+- User information → it will be used each time the user authenticates
+- Product Information → Its going to be used to show products in the user interface
+- Admin information → it will be used each time the admin authenticates
+
+Accessing capabilities: 
+
+- Seller’s information → Its available for the seller to edit and for the administrator to see
+- User information → Its available to the user to edit anytime and for the administrator to see
+- Admin information → Its available for the admin to edit
+- Product Information → Its available for the seller and the administrator to edit and for the users is available to edit only the comments
+
+Data entities and relationships:
+
+- Relation between product and categories → a product belongs to 1 or more categories
+- Relation between Users and comments → a user is able to leave 1 comment
+- Relationship between product and company → Through “Distributed by” is going to be a relation between that product and a company name, 1 or more products belong to 1 company
+
+Integrity Constraints: 
+
+- ‘email’ needs to be with a domain
+- ‘Price’ Can’t be negative values
+- ‘Quantity’ Can’t be Negative values
+- ‘Categories’ Must be predefined
+- ‘Seller’s code’ Needs to be digits and text
+- ‘Password’ Has to be unique and combination of letters and numbers
+
+Data retention requirements 
+
+- Products with offensive comments, the comment will be deleted
+- Sellers with more than a year without any activity will be erased from the database
+- Data of a discontinued product will be erases from the database
 
 
 
