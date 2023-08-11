@@ -199,6 +199,7 @@ Types of information:
 - Seller’s information (Name of the company, email, Password, Phone number, address, local number, DNI)
 - User information (Name, last name, birthdate, email, password)
 - Admin Information (Name, email, password)
+- Comments information (title, Author, date, rating, description)
 - Product Information (Product name, image, categories, description, distributed by, price, Quantity, comments, code, rating)
 
 Frequency of use:
@@ -206,6 +207,7 @@ Frequency of use:
 - Seller’s information → it will be used each time the seller authenticates
 - User information → it will be used each time the user authenticates
 - Product Information → Its going to be used to show products in the user interface
+- Comment information → Its going to be used each time you open a product
 - Admin information → it will be used each time the admin authenticates
 
 Accessing capabilities: 
@@ -213,12 +215,14 @@ Accessing capabilities:
 - Seller’s information → Its available for the seller to edit and for the administrator to see
 - User information → Its available to the user to edit anytime and for the administrator to see
 - Admin information → Its available for the admin to edit
+- Comment information → Its available for the user to see, admin to manage
 - Product Information → Its available for the seller and the administrator to edit and for the users is available to edit only the comments
 
 Data entities and relationships:
 
 - Relation between product and categories → a product belongs to 1 or more categories
 - Relation between Users and comments → a user is able to leave 1 comment
+- Relation between Products and comments → A product can have 0 or more comments
 - Relationship between product and company → Through “Distributed by” is going to be a relation between that product and a company name, 1 or more products belong to 1 company
 
 Integrity Constraints: 
