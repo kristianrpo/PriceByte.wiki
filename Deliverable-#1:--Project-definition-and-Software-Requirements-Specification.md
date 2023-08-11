@@ -123,31 +123,7 @@ A customised proposal sent to users based on their interests, search history, an
 
 ### 3.1 External interface
 
-- **Name of item:** Product Database
-- **Description of purpose:** Database to store the products to show in the store
-- **Source of input or destination of output**: Inputs of the administrator to add, delete or edit, and output showing the products in the web page
-- **Valid range, accuracy, tolerance:** Depends on the type of data
-- **Units of measure:** Price, size and type
-- **Timing:** It is updated real-time
-- **Relationships to other inputs/outputs:** Administrator interface, store’s user interface
-- **Screen formats:** Interface that allows to add or editing products characteristics
-- **Window Format:** Organized into categories, it will apear to the user in format; image and a description
-- **Data formats:** Database structure
-- **Commands Formats:** Actions like add, delete and edit product
-- **Endmessages:** “Added successfully” / “Updated successfully”
-
-- **Name of item:** AI-Model
-- **Description of purpose:** NLP model able to interpret text inputs and generate a search for that description given
-- **Source of input or destination of output**: Recibes the input from the user and provides information to the database to retrieve the matching products
-- **Valid range, accuracy, tolerance:** Depends on the complexity of the queries and the model capacities
-- **Units of measure:** N/A
-- **Timing:** It process real-time queries
-- **Relationships to other inputs/outputs:** Connected with the user’s interface and with the database
-- **Screen formats:** N/A
-- **Window Format:** N/A
-- **Data formats:** Text Data
-- **Commands Formats:** The model converts an input into a database search queries
-- **Endmessages:** Not necessary, it generates a search immediately
+The software does not have external interfaces
 
 ### 3.2. Functions
 1. If a client wants to find a product, then the system shall help him/her by means of filters and AI.
