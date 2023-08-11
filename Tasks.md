@@ -46,7 +46,7 @@ In addition, there are informational resources that demonstrate and detail the v
 ![MOSCOW](https://i.imgur.com/SH7tNB6.png)
 
 # Domain Model
-![DOMAIN_MODEL](https://i.imgur.com/Koeazzd.jpg)
+![DOMAIN_MODEL](https://i.imgur.com/4IhOESM.png)
 # References
 - [0] Google Colaboratoy. [Colab](https://colab.research.google.com).  (Access date: 28/07/2023)
 - [1] Mark Rafferty. ["10 Reasons Why Shopping Online Is Difficult."](https://www.linkedin.com/pulse/10-reasons-shopping-online-difficult-mark-rafferty/) LinkedIn. (Access date: 28/07/2023).
