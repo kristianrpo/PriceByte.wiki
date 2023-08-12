@@ -126,26 +126,26 @@ A customised proposal sent to users based on their interests, search history, an
 The software does not have external interfaces
 
 ### 3.2. Functions
-1. If a client wants to find a product, then the system shall help him/her by means of filters and AI.
-2. The system shall provide the client with the ability to compare products.
-3. The system shall have a review section.
-4. If a seller wants to be part of the platform, then the system shall register him/her or log in.
-5. If a client wants to make a comment or save products, then the system shall register him/her or log in previously.
-6. The system shall allow sellers to manage their products with operations CRUD.
-7. The system shall store information about products, reviews, seller acounts and client accounts in a database.
-8. The system should generate statistical reports on the technology product for the seller.
-9. The system should have descriptions and opinions of each product.
-10. The system should make recommendations based on user searches.
-11. The system should report users and comments who behave inappropriately.
-12. The system should include a section for “Favorite products”.
-13. if the user wishes to change the theme of the page, then the system should provide a feature to customize appearance.
-14. The system could have a section of discounts and offers.
-15. if a user wants to remind a viewed product, then the system could have a user´s search history.
-16. The system could make custom notifications.
-17. The system could offer a price tracking function.
-18. The system could have a trend tracking system to all users.
-19. The system could have information about the availability of a product.
-20. The system could have a calendar of “comming out features”.
+RF001. If a client wants to find a product, then the system shall help him/her by means of filters and AI.
+RF002. The system shall provide the client with the ability to compare products.
+RF003. The system shall have a review section.
+RF004. If a seller wants to be part of the platform, then the system shall register him/her or log in.
+RF005. If a client wants to make a comment or save products, then the system shall register him/her or log in previously.
+RF006. The system shall allow sellers to manage their products with operations CRUD.
+RF007. The system shall store information about products, reviews, seller acounts and client accounts in a database.
+RF008. The system should generate statistical reports on the technology product for the seller.
+RF009. The system should have descriptions and opinions of each product.
+RF010. The system should make recommendations based on user searches.
+RF011. The system should report users and comments who behave inappropriately.
+RF012. The system should include a section for “Favorite products”.
+RF013. if the user wishes to change the theme of the page, then the system should provide a feature to customize appearance.
+RF014. The system could have a section of discounts and offers.
+RF015. if a user wants to remind a viewed product, then the system could have a user´s search history.
+RF016. The system could make custom notifications.
+RF017. The system could offer a price tracking function.
+RF018. The system could have a trend tracking system to all users.
+RF019. The system could have information about the availability of a product.
+RF020. The system could have a calendar of “comming out features”.
 
 
 ### 3.3. Usability Requirements
