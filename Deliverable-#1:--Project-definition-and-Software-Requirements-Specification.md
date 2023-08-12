@@ -119,6 +119,17 @@ A customised proposal sent to users based on their interests, search history, an
 8. **User Interface (UI):** The visual interface and buttons that let users interact with software programs. Users can enter search criteria, check pricing comparisons, use filters, and get suggestions through the project's user interface.
 
 
+**Actors:**
+1. **Seller:** A seller is a person or entity that represents a store by managing products along with their descriptions, and they also see reviews and comments related to those products.
+
+2. **User:** A user is an individual with the ability to interact with a system or platform, seeking out and refining their search for a range of products. This interaction is facilitated through the provision of a comprehensive and detailed description, either expressed in natural language or specified using particular terms. Moreover, users have the capability to access additional information such as references and comments associated with the products they are exploring. 
+
+3. **Product:** A product is an item that can be searched for and posted within a store, possessing specific characteristics. It's possible for the same product to appear in different locations with varying attributes.
+
+4. **Administrator:** An administrator is an individual responsible for overseeing and managing a platform. They have the authority to approve new sellers, monitor product comments, and ensure the platform's integrity. Administrators can remove negative comments and problematic products, safeguarding a secure and reputable environment for users.
+
+5. **Commentary:** A commentary is an object in which customers share their opinions about products and their attributes within a store. These comments include customer information, the time of submission, and details about product delivery. Comments hold significance as they provide a preview review of a store's products for other users to see.
+
 # 3. Specific requirements
 
 ### 3.1 External interface
