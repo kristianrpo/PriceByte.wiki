@@ -250,3 +250,9 @@ Data retention requirements
 - The system must respect the model - view - template structuring provided by the framework.
 - The system data must be kept updated and organized in their respective branches in the remote repository (GitHub) to allow collaborative work in an optimal way.
 - The system must have data analysis to provide information to the web application itself.
+- The system must have high quality images of the products, taken from different angles.
+- The system must have a uniform size and style for product images for an organized appearance.
+- The system as a whole must have a consistent visual style, using the established color palette, fonts and styles of elements such as buttons and links.
+- The system must maintain the same design structure on all pages so that users feel familiar.
+- The system must have fonts that are readable for both computers and mobile devices.
+- The system must have a responsive design.
