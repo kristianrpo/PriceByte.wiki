@@ -130,6 +130,25 @@ A customised proposal sent to users based on their interests, search history, an
 
 5. **Commentary:** A commentary is an object in which customers share their opinions about products and their attributes within a store. These comments include customer information, the time of submission, and details about product delivery. Comments hold significance as they provide a preview review of a store's products for other users to see.
 
+## 2. References
+The use of technology to perform actions related to the purchase of products has had a significant evolution throughout history. From the basic catalog of more than 500 years ago to the brochure of 250 years ago, and after years of progress and new inventions, a historical event, contemporary to the present time, produced significant changes in people's purchasing habits: The pandemic. The growth of e-commerce operations and the use of these tools to obtain products grew (in Colombia), by 73% after this event, thus generating to businesses the opportunity to enrich the online shopping experience and attract consumers thanks to the reach achieved by this "trend" which, for 84% of consumers in Colombia, if the online catalog gives a good user experience, they are sure to return to the page, and therefore, get a greater reach (PYM, [Crecimiento contundente del comercio electrónico en Colombia](https://www.revistapym.com.co/articulos/consumidor/62641/crecimiento-contundente-del-comercio-electronico-en-colombia), Date access: 12/08/2023). PriceByte is a web application that benefits from the aforementioned growth, and seeks to contribute to it, not functioning purely as an online store, but as a tool that facilitates the process of purchasing technology products.
+
+PriceByte addresses a number of key problems that users face when searching for technology products in a specific environment. These problems that the software aims to solve are:
+
+1. **Difficulty locating products in a large catalog**: In a specific environment, e.g., a technology mall with several stores and a wide range of products, shoppers often have difficulty finding specific products that fit their needs. PriceByte solves this problem by providing users with a centralized platform where they can browse and search for technology products from that specific location. This greatly simplifies the search process and reduces the time users spend searching multiple stores. 
+
+2. **Lack of effective comparison**: When comparing products across different physical stores, it can be complicated to gather detailed information and make meaningful comparisons. PriceByte solves this problem by allowing users to easily compare similar technology products from multiple stores in one place. PriceByte's comparison functionality allows users to evaluate differences in terms of features, pricing and other key factors, making it easier to make informed decisions.
+
+3. **Disinformation and Lack of Details**: Customers often face a lack of detailed information about the products they wish to purchase in a physical store. PriceByte addresses this problem by providing complete and accurate product descriptions, along with relevant images and technical details. This helps users make more informed purchasing decisions and reduces the risk of buying unsuitable products.
+
+4. **Time-to-Purchase Optimization**: In a physical shopping environment, users can spend a lot of time scrolling through different stores looking for specific products. PriceByte optimizes this process by allowing users to quickly search and find the exact location of technology products. This saves users time and energy by providing a more efficient shopping experience.
+
+5. **Vendor reach**: There are vendors that have good products, but they are in a location that is not very crowded in a specific environment compared to other vendors in that same location, so even though the vendor has really good products, people don't realize it, and buy items of lesser quality or at prices that are not appropriate. PriceByte gives a better view of technology products to all those sellers with terms to compete in the market.
+
+To ensure that PriceByte is a socially required product that helps solve the problems mentioned above, a survey of 129 people representing various social groups was conducted, from which it was determined that PriceByte is a feasible product and that it facilitates the search for technology products in a specific environment for 96.1% of those surveyed (for more data on the survey, see the task page in the [Information analysis section](https://github.com/kristianrpo/PriceByte/wiki/Tasks#information-analysis)).
+
+PriceByte offers a solution that respects the privacy of users' personal data stored in the database. Also, on the code side, the SSH key method is used to connect to the remote repository, and access the critical repository data, in a more secure way than traditional HTTPS.
+
 # 3. Specific requirements
 
 ### 3.1 External interface
