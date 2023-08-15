@@ -180,47 +180,47 @@ RF020. The system could have a calendar of “comming out features”.
 
 ### 3.3. Usability Requirements
 
-1. **Effectiveness Requirement:**
-   The software system must ensure that at least 90% of users can successfully complete a product search and price comparison within two minutes of initiating a search, across different product categories and filters.
+RU001. **Effectiveness Requirement:**
+   The software system must ensure that at least 90% of users can successfully complete a product search and price comparison within two minutes of initiating a search, across different product categories and filters. <br/>
 
-2. **Efficiency Requirement:**
-   The software system should allow users to apply and adjust filters intuitively. Users should be able to modify filter settings and reapply them without more than five interactions (clicks or taps) on average.
+RU002. **Efficiency Requirement:**
+   The software system should allow users to apply and adjust filters intuitively. Users should be able to modify filter settings and reapply them without more than five interactions (clicks or taps) on average. <br/>
 
-3. **Satisfaction Requirement:**
-   User satisfaction surveys should consistently yield a score of at least 4.2 out of 5 in terms of ease of use, visual appeal, and overall satisfaction with the system's recommendation accuracy.
+RU003. **Satisfaction Requirement:**
+   User satisfaction surveys should consistently yield a score of at least 4.2 out of 5 in terms of ease of use, visual appeal, and overall satisfaction with the system's recommendation accuracy. <br/>
 
-4. **Contextual Adaptability Requirement:**
- The system should ensure optimal readability and usability on various screen sizes and resolutions.
+RU004. **Contextual Adaptability Requirement:**
+ The system should ensure optimal readability and usability on various screen sizes and resolutions. <br/>
 
-5. **Error Handling and Recovery Requirement:**
-   The software should provide clear and informative error messages whenever a user enters incorrect search criteria or experiences a connectivity issue. The error messages should guide users on how to correct the issue and continue using the system seamlessly.
+RU005. **Error Handling and Recovery Requirement:**
+   The software should provide clear and informative error messages whenever a user enters incorrect search criteria or experiences a connectivity issue. The error messages should guide users on how to correct the issue and continue using the system seamlessly. <br/>
 
 
-6. **Response Time Requirement:**
-   The software system should ensure that 90% of search queries and actions, such as applying filters or viewing recommendations, are responded to within 3 seconds of user interaction.
+RU006. **Response Time Requirement:**
+   The software system should ensure that 90% of search queries and actions, such as applying filters or viewing recommendations, are responded to within 3 seconds of user interaction. <br/>
 
-7. **Navigation and Orientation Requirement:**
-    Users should be able to easily navigate back to previous screens or steps within the application using a consistent and intuitive navigation structure, reducing the risk of user disorientation.
+RU007. **Navigation and Orientation Requirement:**
+    Users should be able to easily navigate back to previous screens or steps within the application using a consistent and intuitive navigation structure, reducing the risk of user disorientation. <br/>
 
 ### 3.4. Performance Requirements
 
 
-1. **Simultaneous User Support Requirement:**
-   The software system should accommodate at least 50 simultaneous users interacting with the system at any given time.
+RP001. **Simultaneous User Support Requirement:** 
+   The software system should accommodate at least 50 simultaneous users interacting with the system at any given time. <br/>
 
-2. **Data Handling Requirement:**
-   The software system must handle a diverse range of product information, including text, images, and pricing data. It should support a minimum of 1,000 distinct product listings.
-
-
-3. **Transaction Processing Requirement:**
-   The system must handle a minimum of 100 search queries, product comparisons per minute during normal workload conditions.
+RP002. **Data Handling Requirement:**
+   The software system must handle a diverse range of product information, including text, images, and pricing data. It should support a minimum of 1,000 distinct product listings. <br/>
 
 
-4. **Peak User Load Requirement:**
-   The system should be designed to handle a surge in user activity during promotional events, aiming to accommodate a 50% increase in simultaneous users compared to regular usage patterns.
+RP003. **Transaction Processing Requirement:**
+   The system must handle a minimum of 100 search queries, product comparisons per minute during normal workload conditions. <br/>
 
-5. **Data Synchronization Requirement:**
-When fetching real-time data from IoT devices within the mall, the system should update product availability and location information within 2 minutes of the change occurring.
+
+RP004. **Peak User Load Requirement:**
+   The system should be designed to handle a surge in user activity during promotional events, aiming to accommodate a 50% increase in simultaneous users compared to regular usage patterns. <br/>
+
+RP005. **Data Synchronization Requirement:**
+When fetching real-time data from IoT devices within the mall, the system should update product availability and location information within 2 minutes of the change occurring. <br/>
 
 ### 3.5 Logical Database requirements
 
