@@ -230,7 +230,7 @@ Types of information:
 - User information (Name, last name, birthdate, email, password)
 - Admin Information (Name, email, password)
 - Comments information (title, Author, date, rating, description)
-- Product Information (Product name, image, categories, description, distributed by, price, Quantity, comments, code, rating)
+- Product Information (Product name, image, categories, description, distributed by, price, Quantity, code)
 
 Frequency of use:
 
