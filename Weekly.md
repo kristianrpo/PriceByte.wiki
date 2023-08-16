@@ -27,6 +27,21 @@ This week, I'm going to work on the first sprint's documentation and create a sk
 
 Yes, there may be some obstacles in the way. For instance, it may be challenging to pinpoint the exact needs of the customer and how to address them. It may also prove challenging to ensure that the platform is appealing to all team members and that the customer will find it comfortable.
 
+
+### Week of August 4 through August 10
+
+**What did I do last week?**
+
+Last week I worked into the document of the first sprint, I connected the database and the project on my server to start coding and at least I make diagrams that will help to structure the platform.
+
+**What am I going to do this week?**
+
+This week I am going to start coding and study my functionalities into the project, also I am going to talk with my team about next stages of the product and also sprints.
+
+**Is there any obstacle in the way ?**
+
+There may be obstacles in the way such as version management in the project on github that can make a mess in the development of the project.
+
 # Nicolás Hurtado
 
 ### Week of July 28 through August 3
