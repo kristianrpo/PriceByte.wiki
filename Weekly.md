@@ -5,7 +5,7 @@
 **What am I going to do this week?**
 I'm going to gather data this week on the issue we need to tackle. Because of a survey, I will also begin the paperwork needed by the Sprint 0, such as the vision, product vision board, and MOSCOW.
 
-**Is there any obstacle in the way ?**
+**Are there any obstacle in the way ?**
 The challenge for the week is that since we did nothing the previous week, it won't be possible to answer all of the weekly's questions.
 
 ### Week of August 4 through August 10
@@ -23,12 +23,12 @@ During the past week, I actively contributed to Sprint 0, focusing on crucial pr
 
 This week, I'm going to work on the first sprint's documentation and create a sketch of the platform that will be used by the group to determine what the needs of consumers and clients are.
 
-**Is there any obstacle in the way ?**
+**Are there any obstacle in the way ?**
 
 Yes, there may be some obstacles in the way. For instance, it may be challenging to pinpoint the exact needs of the customer and how to address them. It may also prove challenging to ensure that the platform is appealing to all team members and that the customer will find it comfortable.
 
 
-### Week of August 4 through August 10
+### Week of August 11 through August 17
 
 **What did I do last week?**
 
@@ -38,7 +38,7 @@ Last week I worked into the document of the first sprint, I connected the databa
 
 This week I am going to start coding and study my functionalities into the project, also I am going to talk with my team about next stages of the product and also sprints.
 
-**Is there any obstacle in the way ?**
+**Are there any obstacle in the way ?**
 
 There may be obstacles in the way such as version management in the project on github that can make a mess in the development of the project.
 
@@ -93,7 +93,7 @@ I used to find it difficult to think of realistic requirements that would meet u
 
 ### Week of August 4 through August 10
 
-**What did i do last week?**
+**What did I do last week?**
 
 Last week, I accomplished the following tasks: firstly, I designed and published a survey to assess the significance of our product, and we received an impressive 129 responses. Secondly, I developed a Python program to analyze the survey data and generate informative graphs. Thirdly, I successfully designed a prototype for the web application. Finally, I actively contributed to the development of both the MOSCOW (Must-Have, Should-Have, Could-Have, and Won't-Have) prioritization technique and the Product Vision Board.
 
@@ -105,4 +105,20 @@ This week, I will be working on the product scope description (point 1.2 of deli
 
 Yes, mainly the definition of the 20 functional requirements is the primary challenge for me. I often find myself confusing them with the non-functional requirements. However, with more information and a lot of concentration, I am confident that I can easily overcome this issue.
 
+### Week of August 11 through August 17
 
+**What did I do last week?**
+I worked on deliverable #1, specifically in the product scope, product functions, design constraints, functional requirements and domain model.
+
+**What am I going to do this week?**
+This week I will work on:
+- Project organization in Django.
+- Advancing into the database (storing products and vendors).
+- Progress on searching products by name.
+- Progress on the details of the selected product.
+- Development of the references in the delivery #1 (item 2).
+- Contribution in the video of deliverable #1 (item 4).
+- Support on product pitch.
+
+**Are there any obstacles in the way?**
+Yes, the little knowledge about the framework generates difficulties at the coding time, but thanks to the documentation that it contains, it is easy to learn it.
