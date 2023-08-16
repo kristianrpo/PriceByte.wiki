@@ -53,4 +53,4 @@ In addition, there are informational resources that demonstrate and detail the v
 
 
 #High level diagram
-![HIGH_LEVEL_DIAGRAM](https://imgur.com/a/ryJp0zu)
+![HIGH_LEVEL_DIAGRAM](https://i.imgur.com/RChEhzR.png)
