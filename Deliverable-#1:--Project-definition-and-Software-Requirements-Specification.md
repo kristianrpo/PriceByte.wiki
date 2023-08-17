@@ -287,6 +287,8 @@ Data retention requirements
 - The system must have fonts that are readable for both computers and mobile devices.
 - The system must have a responsive design.
 
-# Video
+# 4. Video
+
 <iframe src="https://player.vimeo.com/video/855227744?h=5ca32c75e7" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 <p><a href="https://vimeo.com/855227744">Deliverable 1 - Video</a> from <a href="https://vimeo.com/user118228530">Nicol&aacute;s Hurtado Am&eacute;zquita</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+![Video](https://vimeo.com/855227744)
