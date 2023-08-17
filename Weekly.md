@@ -74,6 +74,19 @@ I will work in completing the sprint’s documentation, also i am working docume
 
 I will encounter obstacles when documenting aspects like limitations, logical database requirements and external interfaces, it can be challenging think in possible limitations, and requirements of the database because i have to consider some aspects like the performance and accessibility, also including all the external interfaces and interactions that the application will have. 
 
+### Week of August 11 through August 17
+
+**What did I do last week?**
+
+Last week I worked documenting the first sprint and documenting functionalities, structure and characteristics of the software, I worked also in the planning of the Django structure and logic
+
+**What am I going to do this week?**
+
+This week I am going to start coding the initial state of the project and talk with the team to improve some functions and think in the following stages of the project, also I’m reading and searching info about Filters in stores and Transfer learning 
+
+**Are there any obstacle in the way ?**
+
+There may be obstacles in the way like the building of the structure of the entire software and then for the team to be able to work in the same code managing git and Github, in addition it may be obstacles when start implementing functionalities into the software
 
 # Kristian Restrepo Osorio
 
