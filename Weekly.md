@@ -42,6 +42,21 @@ This week I am going to start coding and study my functionalities into the proje
 
 There may be obstacles in the way such as version management in the project on github that can make a mess in the development of the project.
 
+
+### Week of August 18 through August 25
+
+**What did I do last week?**
+
+Last week I worked into the implementation of a small part of my functionalities and also helped into the documentation needed to finish the first sprint of the project.
+
+**What am I going to do this week?**
+
+This week I am going to work strongly into the implementation of my functionalities, at the end of this week I want to have a big part of them with the intention of start implementing other functionalities of other sprints. Also I am going to share with my group ideas and divide some parts of the second sprint.
+
+**Are there any obstacle in the way ?**
+
+At these sprint maybe could be the correct manage of the project and also the implementation of good practices in which we comment the project with the ideal that other programmers or people can understand the parts of it.
+
 # Nicolás Hurtado
 
 ### Week of July 28 through August 3
