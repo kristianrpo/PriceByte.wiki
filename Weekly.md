@@ -135,3 +135,15 @@ This week I will work on:
 
 **Are there any obstacles in the way?**
 Yes, the little knowledge about the framework generates difficulties at the coding time, but thanks to the documentation that it contains, it is easy to learn it.
+
+### Week of August 18 through August 24
+
+**What did I do last week?**
+- I mainly advanced in the code development, organized the project in Django, structured the database with the framework (the products and vendors class) and created the functionality and the visual aspect of the product search and the details of each product, these last two using generic Django classes.
+- I helped with the final details of deliverable #1, and contributed to the sprint review.
+
+**What am I going to do this week?**
+This week, I will perform the sprint retrospective with the working group, and I will also add a new filter to search products by price, this being a preview of the product comparison functional requirement.
+
+**Are there any obstacles in the way?**
+I think the most difficult obstacle this week will be to coordinate opinions with the work team as to what we have done well, and what we have done badly, in order to finally improve as a group and obtain better results.
