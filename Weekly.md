@@ -121,9 +121,11 @@ Yes, mainly the definition of the 20 functional requirements is the primary chal
 ### Week of August 11 through August 17
 
 **What did I do last week?**
+
 I worked on deliverable #1, specifically in the product scope, product functions, design constraints, functional requirements and domain model.
 
 **What am I going to do this week?**
+
 This week I will work on:
 - Project organization in Django.
 - Advancing into the database (storing products and vendors).
@@ -134,6 +136,7 @@ This week I will work on:
 - Support on product pitch.
 
 **Are there any obstacles in the way?**
+
 Yes, the little knowledge about the framework generates difficulties at the coding time, but thanks to the documentation that it contains, it is easy to learn it.
 
 ### Week of August 18 through August 24
