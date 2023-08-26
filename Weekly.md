@@ -103,6 +103,20 @@ This week I am going to start coding the initial state of the project and talk w
 
 There may be obstacles in the way like the building of the structure of the entire software and then for the team to be able to work in the same code managing git and Github, in addition it may be obstacles when start implementing functionalities into the software
 
+### Week of August 18 through August 25
+
+**What did I do last week?**
+
+Last week I worked in the ending of the first sprint and starting working in the functionalities im in charge of.
+
+**What am I going to do this week?**
+
+This week im going to continue working in the functionalities hoping that at the end of the week, i will have done them and i will start to implement them in the project
+
+**Are there any obstacle in the way ?**
+
+It may be an obstacle implementing the functionalities and joining them into the hole project, looking for these to work and fix well together
+
 # Kristian Restrepo Osorio
 
 ### Week of July 28 through August 3
