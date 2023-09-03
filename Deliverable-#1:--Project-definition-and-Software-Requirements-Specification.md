@@ -156,26 +156,27 @@ PriceByte offers a solution that respects the privacy of users' personal data st
 The software does not have external interfaces
 
 ### 3.2. Functions
-RF001. If a client wants to find a product, then the system shall help him/her by means of filters and AI.<br/>
-RF002. The system shall provide the client with the ability to compare products.<br/>
-RF003. The system shall have a review section.<br/>
-RF004. If a seller wants to be part of the platform, then the system shall register him/her or log in.<br/>
-RF005. If a client wants to make a comment or save products, then the system shall register him/her or log in previously.<br/>
-RF006. The system shall allow sellers to manage their products with operations CRUD.<br/>
-RF007. The system shall store information about products, reviews, seller acounts and client accounts in a database.<br/>
-RF008. The system should generate statistical reports on the technology product for the seller.<br/>
-RF009. The system should have descriptions and opinions of each product.<br/>
-RF010. The system should make recommendations based on user searches.<br/>
-RF011. The system should report users and comments who behave inappropriately.<br/>
-RF012. The system should include a section for “Favorite products”.<br/>
-RF013. if the user wishes to change the theme of the page, then the system should provide a feature to customize appearance.<br/>
-RF014. The system could have a section of discounts and offers.<br/>
-RF015. if a user wants to remind a viewed product, then the system could have a user´s search history.<br/>
-RF016. The system could make custom notifications.<br/>
-RF017. The system could offer a price tracking function.<br/>
-RF018. The system could have a trend tracking system to all users.<br/>
-RF019. The system could have information about the availability of a product.<br/>
-RF020. The system could have a calendar of “comming out features”.
+RF01. If a client wants to find a product, then the system shall provide the client with the ability to search products giving a natural language description of the product.<br/>
+RF02. If a client wants to list the products by filter, then the system shall provide the client with ability to select a filter parameter like price, rating, guarantee, and the average of the above.<br/>
+RF03. The system shall organize the searched product by the selected filter.<br/>
+RF04. The system shall have a review section for each product, where other clients' comments and rates about this product are listed.<br/>
+RF05. If a client is logged into platform, then the system shall provide the client with the ability to leave comments and rate products.<br/>
+RF06. If a seller wants to be part of the platform, then the system shall provide the seller with the ability to register on the platform, requesting name of the company, NIT, email, password, address, cellphone and stall number.<br/>
+RF07. The system shall provide the seller with the ability to login to the platform, requesting email and password.<br/>
+RF08. If a seller is logged in, then the system shall allow sellers to create products (requesting id, name, category, description, supplier), edit all fields of a product and delete products. <br/>
+RF09. The system shall store information about products, reviews, seller acounts and client accounts in a database.<br/>
+RF10. If the seller is logged in, then the system should generate statistical reports about the best rated products of each seller.<br/>
+RF11. If the client is logged in and wants to mark a product as a favorite, then the system should include the product into the "Favorite products" section of the client.<br/>
+RF12. If the client is logged in, then the system should make product recommendations based on each client favorite products.<br/>
+RF13. If the seller is loged and considers a comment inappropriate, then the system should provide the seller with the ability to report the comment.<br/>
+RF14. if the user wishes to change the theme of the page, then the system should provide a feature to customize appearance.<br/>
+RF14. The system could provide the client with the ability to have a section of disccounts and offers.
+RF15. if a user wants to remind a viewed product, then the system could have a user´s search history.<br/>
+RF16. The system could make custom notifications.<br/>
+RF17. The system could offer a price tracking function.<br/>
+RF18. The system could have a trend tracking system to all users.<br/>
+RF19. The system could have information about the availability of a product.<br/>
+RF20. The system could have a calendar of “comming out features”.
 
 
 ### 3.3. Usability Requirements
