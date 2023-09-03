@@ -156,26 +156,26 @@ PriceByte offers a solution that respects the privacy of users' personal data st
 The software does not have external interfaces
 
 ### 3.2. Functions
-RF01. If a client wants to find a product, then the system shall provide the client with the ability to search products giving a natural language description of the product.<br/>
-RF02. If a client wants to list the products by filter, then the system shall provide the client with ability to select a filter parameter like price, rating, guarantee, and the average of the above.<br/>
-RF03. The system shall organize the searched product by the selected filter.<br/>
-RF04. The system shall have a review section for each product, where other clients' comments and rates about this product are listed.<br/>
-RF05. If a client is logged into platform, then the system shall provide the client with the ability to leave comments and rate products.<br/>
-RF06. If a seller wants to be part of the platform, then the system shall provide the seller with the ability to register on the platform, requesting name of the company, NIT, email, password, address, cellphone and stall number.<br/>
-RF07. The system shall provide the seller with the ability to login to the platform, requesting email and password.<br/>
-RF08. If a seller is logged in, then the system shall allow sellers to create products (requesting id, name, category, description, supplier), edit all fields of a product and delete products. <br/>
-RF09. The system shall store information about products, reviews, seller acounts and client accounts in a database.<br/>
-RF10. If the seller is logged in, then the system should generate statistical reports about the best rated products of each seller.<br/>
-RF11. If the client is logged in and wants to mark a product as a favorite, then the system should include the product into the "Favorite products" section of the client.<br/>
-RF12. If the client is logged in, then the system should make product recommendations based on each client favorite products.<br/>
-RF13. If the seller is loged and considers a comment inappropriate, then the system should provide the seller with the ability to report the comment.<br/>
-RF14. if the user wishes to change the theme of the page, then the system should provide a feature to customize appearance.<br/>
-RF15. The system could provide the client with the ability to have a section of disccounts and offers for products.<br/>
-RF16. If the client is logged in, then the system could provide the client with the ability to have a "search history" section for all products he/she has already searched while was logged in.<br/>
-RF17. The system could provide the client with custom notifications via email about disccounts and offers for products.<br/>
-RF18. If the client is logged in, then the system could provide him/her with a price tracking system about a specific product.<br/>
-RF19. The system could provide information about the availability of a product.<br/>
-RF20. The system could provide a calendar of “comming out features”.<br/>
+RF01. If a client wants to find a product, then the system shall provide the client with the ability to search products giving a natural language description of the product.
+RF02. If a client wants to list the products by filter, then the system shall provide the client with the ability to select a filter parameter like price, rating, guarantee, and the average of the above.
+RF03. The system shall organize the searched product by the selected filter.
+RF04. The system shall have a review section for each product, where other clients' comments and rates about this product are listed.
+RF05. If a client is logged into the platform, then the system shall provide the client with the ability to leave comments and rate products.
+RF06. If a seller wants to be part of the platform, then the system shall provide the seller with the ability to register on the platform, requesting the name of the company, NIT, email, password, address, cellphone, and stall number.
+RF07. The system shall provide the seller with the ability to login to the platform, requesting an email and password.
+RF08. If a seller is logged in, then the system shall allow sellers to create products (requesting ID, name, category, description, supplier), edit all fields of a product, and delete products.
+RF09. The system shall store information about products, reviews, seller accounts, and client accounts in a database.
+RF10. If the seller is logged in, then the system should generate statistical reports about the best-rated products of each seller.
+RF11. If the client is logged in and wants to mark a product as a favorite, then the system should include the product in the "Favorite products" section of the client.
+RF12. If the client is logged in, then the system should make product recommendations based on each client's favorite products.
+RF13. If the seller is logged in and considers a comment inappropriate, then the system should provide the seller with the ability to report the comment.
+RF14. If the user wishes to change the theme of the page, then the system should provide a feature to customize the appearance.
+RF15. The system could provide the client with the ability to have a section of discounts and offers for products.
+RF16. If the client is logged in, then the system could provide the client with the ability to have a "search history" section for all products he/she has already searched while logged in.
+RF17. The system could provide the client with custom notifications via email about discounts and offers for products.
+RF18. If the client is logged in, then the system could provide him/her with a price tracking system for a specific product.
+RF19. The system could provide information about the availability of a product.
+RF20. The system could provide a calendar of “coming out features”.
 
 
 ### 3.3. Usability Requirements
