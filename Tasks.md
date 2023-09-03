@@ -56,6 +56,7 @@ In addition, there are informational resources that demonstrate and detail the v
 
 # Deployment diagram
 ![DEPLOYMENT DIAGRAM](https://i.imgur.com/L5W7WIB.png)
+![DEPLOYMENT DIAGRAM (ORIGINAL)](https://imgur.com/a/WqwDB18)
 
 
 # References
