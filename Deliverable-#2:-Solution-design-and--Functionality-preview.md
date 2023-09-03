@@ -4,6 +4,7 @@
 ![img](https://i.imgur.com/gZ8nxyK.png)
 
 ### 1.2. Component Diagram
+![COMPONENTS_DIAGRAM](https://i.imgur.com/fI6LfPa.jpg)
 
 ### 1.3. Data Model
 ![image](https://github.com/kristianrpo/PriceByte/assets/140737661/40adcaac-ffcf-437c-9790-60d2840406f4)
