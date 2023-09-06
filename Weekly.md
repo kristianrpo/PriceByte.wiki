@@ -182,3 +182,34 @@ This week, I will perform the sprint retrospective with the working group, and I
 **Are there any obstacles in the way?**
 
 I think the most difficult obstacle this week will be to coordinate opinions with the work team as to what we have done well, and what we have done badly, in order to finally improve as a group and obtain better results.
+
+### Week of August 25 through August 31
+
+**What did I do last week?**
+
+The previous week I conducted the sprint retrospective with the team and we raised points to improve the project management. In addition, I also implemented the functionality to filter products by price, score and warranties.
+
+**What am I going to do this week?**
+
+This week I will work on creating a customer friendly view where the customer can see the top products related to his search and filter, as well as another view where he can see all the products related to his search and filter.
+
+**Are there any obstacles in the way?**
+
+Yes, the obstacle is the little knowledge I have about the framework to generate functionalities like product pagination, etc, but by reading documentation I can tackle this obstacle.
+
+### Week of September 1 through September 7
+
+**What did I do last week?**
+
+Last week I worked on the views of the top products related to the customer's search and the view of all products in general related to the customer's search.
+
+**What am I going to do this week?**
+
+This week I will work on:
+- Creating the PriceByte component diagram.
+- Contributing to the video for deliverable #2.
+- Create functionality that allows sellers to do CRUD operations with their products. 
+
+**Are there any obstacles in the way?**
+
+This week I am faced with the problem that I don't have much knowledge about the type of diagram I should make, and although the teacher at the beginning of the week did an explanation, there are things that I still need to understand better by studying the documentation.
