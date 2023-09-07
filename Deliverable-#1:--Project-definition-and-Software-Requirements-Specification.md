@@ -165,7 +165,7 @@ RF02. If a client wants to list the products by filter, then the system shall pr
 RF03. The system shall organize the searched product by the selected filter.
 
 
-RF04. The system shall have a review section for each product, where other clients' comments and rates about this product are listed.
+RF04. If a client is logged in and is in the details of a specific product, then the system shall allow the user to view the reviews section of that product, where other clients’ comments and rates are listed.
 
 
 RF05. If a client is logged into the platform, then the system shall provide the client with the ability to leave comments and rate products.
@@ -198,10 +198,10 @@ RF13. If the seller is logged in and considers a comment inappropriate, then the
 RF14. If the user wishes to change the theme of the page, then the system should provide a feature to customize the appearance.
 
 
-RF15. The system could provide the client with the ability to have a section of discounts and offers for products.
+RF15. The system could provide the client with the ability to search and find discounts and offers for products.
 
 
-RF16. If the client is logged in, then the system could provide the client with the ability to have a "search history" section for all products he/she has already searched while logged in.
+RF16. If a client is logged in, then the system could offer him the possibility to search his product history for previous searches.
 
 
 RF17. The system could provide the client with custom notifications via email about discounts and offers for products.
