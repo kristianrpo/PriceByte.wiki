@@ -162,7 +162,7 @@ RF01. If a client wants to find a product, then the system shall provide the cli
 RF02. If a client wants to list the products by filter, then the system shall provide the client with the ability to select a filter parameter like price, rating, guarantee, and the average of the above.
 
 
-RF03. The system shall organize the searched product by the selected filter.
+RF03. The system shall organize and display the searched product by the selected filter.
 
 
 RF04. The system shall display the details of each product, listing important information about the product, such as name, price, description, stock and seller data associated with the product.
