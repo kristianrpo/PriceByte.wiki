@@ -14,7 +14,7 @@ Link of the Data Model: https://app.genmymodel.com/editor/edit/_7G7C0EkFEe6SCbCx
 # 2. Mockups
 
 ### 2.1. Add product interface (Mockup)
-![img](https://i.imgur.com/hTzEZ93.png)
+![img](https://i.imgur.com/wlaEFvm.png)
 
 ### 2.2. Add seller interface (Mockup)
 ![img](https://i.imgur.com/eJKB6J4.png)
