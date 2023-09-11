@@ -54,5 +54,6 @@
 [README](https://github.com/kristianrpo/PriceByte/blob/main/README.md)
 
 # 4. Video
+[Video](https://vimeo.com/863025050?share=copy)
 
 # 5. Project management 
