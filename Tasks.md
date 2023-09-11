@@ -53,6 +53,7 @@ In addition, there are informational resources that demonstrate and detail the v
 
 # Component diagram
 ![COMPONENTS DIAGRAM](https://i.imgur.com/7ElQY3W.png)
+![COMPONENTS_DIAGRAM_2](https://i.imgur.com/V3upt8N.jpg)
 
 # Deployment diagram
 ![DEPLOYMENT DIAGRAM](https://i.imgur.com/L5W7WIB.png)
