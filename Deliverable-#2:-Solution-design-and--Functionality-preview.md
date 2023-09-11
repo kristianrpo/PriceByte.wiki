@@ -39,10 +39,13 @@ Link of the Data Model: https://app.genmymodel.com/editor/edit/_7G7C0EkFEe6SCbCx
 ### 2.10 Log In 
 ![img](https://i.imgur.com/K7IQUa0.png)
 
-### 2.11 Add product interface
+### 2.11 Seller interface
+![img](https://i.imgur.com/HQXvZyA.png)
+
+### 2.12 Add product interface
 ![img](https://i.imgur.com/B2Oe6mA.png)
 
-### 2.12 Comment products
+### 2.13 Comment products
 ![img](https://i.imgur.com/UDNshn1.png)
 
 
