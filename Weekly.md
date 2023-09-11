@@ -117,6 +117,34 @@ This week im going to continue working in the functionalities hoping that at the
 
 It may be an obstacle implementing the functionalities and joining them into the hole project, looking for these to work and fix well together
 
+### Week of August 26 through August 1
+
+**What did I do last week?**
+
+Last week I worked on the logic of processing and using the data or the products to use it in the NLP net, I'm trying to use tools that provide me with text analising instead of creating from scratch the GPT model.
+
+**What am I going to do this week?**
+
+This week, I will decide on the appropriate tool and model for the project based on factors such as model size and complexity, without compromising application performance.
+
+**Are there any obstacle in the way ?**
+
+Managing data and implementing logic into the system can be challenging when dealing with real product descriptions, not just numbers and samples.
+
+### Week of August 2 through August 8
+
+**What did I do last week?**
+
+Last week I worked into the logic and the tests of the model I decided to use, The framework its called spaCy, and the model is es_core_news_md
+
+**What am I going to do this week?**
+
+I am going to implement the model and logic to compare descriptions and characteristics and display the best similarities on the screen.
+
+**Are there any obstacle in the way ?**
+
+Ensure the model works with optimal performance and adapt the project to meet new requirements.
+
 # Kristian Restrepo Osorio
 
 ### Week of July 28 through August 3
