@@ -7,7 +7,7 @@
 ![COMPONENTS_DIAGRAM](https://i.imgur.com/fI6LfPa.jpg)
 
 ### 1.3. Data Model
-![image](![image](https://github.com/kristianrpo/PriceByte/assets/140737661/286ea9ee-d58d-4c39-a581-6b129d4b58f8))
+![image](![image](https://imgur.com/a/bax9DOW))
 
 
 
