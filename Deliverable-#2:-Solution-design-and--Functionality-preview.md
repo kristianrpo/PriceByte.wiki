@@ -7,9 +7,9 @@
 ![COMPONENTS_DIAGRAM](https://i.imgur.com/fI6LfPa.jpg)
 
 ### 1.3. Data Model
-![image](https://github.com/kristianrpo/PriceByte/assets/140737661/40adcaac-ffcf-437c-9790-60d2840406f4)
+![image](![image](https://github.com/kristianrpo/PriceByte/assets/140737661/286ea9ee-d58d-4c39-a581-6b129d4b58f8))
 
-Link of the Data Model: https://app.genmymodel.com/editor/edit/_7G7C0EkFEe6SCbCxmAtZhg#
+
 
 # 2. Mockups
 ### 2.1 Main interface
