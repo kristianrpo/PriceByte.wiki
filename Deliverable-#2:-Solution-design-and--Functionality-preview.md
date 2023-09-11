@@ -28,19 +28,22 @@ Link of the Data Model: https://app.genmymodel.com/editor/edit/_7G7C0EkFEe6SCbCx
 ![img](https://i.imgur.com/6DSrk6c.png)
 
 ### 2.6 Product details
-![img](https://i.imgur.com/qk2UqfQ.png)
+![img](https://i.imgur.com/nqUqD4h.png)
 
 ### 2.7 Sign In
-![img](https://i.imgur.com/qaUOAzS.png)
+![img](https://i.imgur.com/miK4qOG.png)
 
 ### 2.8 Register (Seller)
-![img](https://i.imgur.com/0IlbP0K.png)
+![img](https://i.imgur.com/6ZQyU2l.png)
 
 ### 2.10 Log In 
-![img](https://i.imgur.com/CDtfVdW.png)
+![img](https://i.imgur.com/K7IQUa0.png)
 
 ### 2.11 Add product interface
 ![img](https://i.imgur.com/B2Oe6mA.png)
+
+### 2.12 Comment products
+![img](https://i.imgur.com/UDNshn1.png)
 
 
 
