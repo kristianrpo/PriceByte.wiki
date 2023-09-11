@@ -51,6 +51,7 @@
 
 
 # 3. Repository
+[README](https://github.com/kristianrpo/PriceByte/blob/main/README.md)
 
 # 4. Video
 
