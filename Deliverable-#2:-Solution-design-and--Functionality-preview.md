@@ -7,7 +7,7 @@
 ![COMPONENTS_DIAGRAM](https://i.imgur.com/fI6LfPa.jpg)
 
 ### 1.3. Data Model
-![DATA_MODEL]((https://imgur.com/VrJfeqC))
+![DATA_MODEL](https://i.imgur.com/VrJfeqC.png)
 
 
 
