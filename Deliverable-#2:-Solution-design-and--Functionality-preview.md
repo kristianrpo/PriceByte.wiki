@@ -12,12 +12,37 @@
 Link of the Data Model: https://app.genmymodel.com/editor/edit/_7G7C0EkFEe6SCbCxmAtZhg#
 
 # 2. Mockups
+### 2.1 Main interface
+![img](https://i.imgur.com/0B66Ii0.png)
 
-### 2.1. Add product interface (Mockup)
-![img](https://i.imgur.com/wlaEFvm.png)
+### 2.2 Normal search with filters
+![img](https://i.imgur.com/va1DFBm.png)
 
-### 2.2. Add seller interface (Mockup)
-![img](https://i.imgur.com/eJKB6J4.png)
+### 2.3 Button "Ver mas"
+![img](https://i.imgur.com/qRoZzQW.png)
+
+### 2.4 Button "Dar descripcion del product"
+![img](https://i.imgur.com/mNNbhC6.png)
+
+### 2.5 NLP search
+![img](https://i.imgur.com/6DSrk6c.png)
+
+### 2.6 Product details
+![img](https://i.imgur.com/qk2UqfQ.png)
+
+### 2.7 Sign In
+![img](https://i.imgur.com/qaUOAzS.png)
+
+### 2.8 Register (Seller)
+![img](https://i.imgur.com/0IlbP0K.png)
+
+### 2.10 Log In 
+![img](https://i.imgur.com/CDtfVdW.png)
+
+### 2.11 Add product interface
+[img](https://i.imgur.com/B2Oe6mA.png)
+
+
 
 # 3. Repository
 
