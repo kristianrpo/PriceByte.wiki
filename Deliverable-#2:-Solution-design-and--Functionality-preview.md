@@ -40,7 +40,7 @@ Link of the Data Model: https://app.genmymodel.com/editor/edit/_7G7C0EkFEe6SCbCx
 ![img](https://i.imgur.com/CDtfVdW.png)
 
 ### 2.11 Add product interface
-[img](https://i.imgur.com/B2Oe6mA.png)
+![img](https://i.imgur.com/B2Oe6mA.png)
 
 
 
