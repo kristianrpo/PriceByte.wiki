@@ -56,4 +56,7 @@
 # 4. Video
 [Video](https://vimeo.com/863025050?share=copy)
 
-# 5. Project management 
+# 5. Project management
+[Backlog](https://github.com/users/kristianrpo/projects/1)
+[Weekly](https://github.com/kristianrpo/PriceByte/wiki/Weekly)
+[Tasks](https://github.com/kristianrpo/PriceByte/wiki/Tasks)
