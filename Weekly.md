@@ -57,6 +57,45 @@ This week I am going to work strongly into the implementation of my functionalit
 
 At these sprint maybe could be the correct manage of the project and also the implementation of good practices in which we comment the project with the ideal that other programmers or people can understand the parts of it.
 
+
+### Week of August 25 through August 31
+
+**What did I do last week?**
+
+Last week I worked into the data diagram of the project and also worked into the code of the commentary section.
+
+**What am I going to do this week?**
+
+This week I am going to finish the commentary section for clients in front and backend.
+**Are there any obstacle in the way ?**
+
+At this sprint there are some problems with some pulls of the project because sometimes it is not posible to merge the main version of the project and we have to do it manually.
+
+### Week of August 31 through September 5
+
+**What did I do last week?**
+
+Last week I worked into the commentary section and finished but it was a problem with the versions so the solution was to erase some partes of it including this commentary section, so I have to do it again.
+
+**What am I going to do this week?**
+
+This week I have to do the commentary section again and do the login and register section
+**Are there any obstacle in the way ?**
+
+At this point there is important the time of the sprint because I have a lot of work to do.
+
+### Week of September 5 through September 12
+
+**What did I do last week?**
+
+This weeek I finished both of my work with the commentary section, the login page(for client and users) and the register page for both of them.
+
+**What am I going to do this week?**
+This week I am going to work into the statistics for the page.
+**Are there any obstacle in the way ?**
+
+At this time I don't see any obstacle but again we have to take care with the versions of the project.
+
 # Nicolás Hurtado
 
 ### Week of July 28 through August 3
