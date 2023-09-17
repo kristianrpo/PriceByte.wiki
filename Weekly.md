@@ -280,3 +280,21 @@ This week I will work on:
 **Are there any obstacles in the way?**
 
 This week I am faced with the problem that I don't have much knowledge about the type of diagram I should make, and although the teacher at the beginning of the week did an explanation, there are things that I still need to understand better by studying the documentation.
+
+### Week of September 8 through September 14
+
+**What did I do last week?**
+
+- I created the component diagram of the web application.
+- I contributed in the video of deliverable #2.
+- I created the functionality that allows sellers to do CRUD operations with their products.
+
+**What am I going to do this week?**
+
+- I will fix bugs in certain functional aspects of the web application.
+- I will fix bugs in certain visual aspects of the web application.
+- I will create a filter that will allow to search products by rating.
+
+**Are there any obstacles in the way?**
+
+This week I have no obstacle to carry out what I have proposed, since practically everything is done to expose on Thursday, and I just have to fix and add small details for a better user experience in the use of the web application.
