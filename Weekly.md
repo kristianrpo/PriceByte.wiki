@@ -170,7 +170,7 @@ This week, I will decide on the appropriate tool and model for the project based
 
 Managing data and implementing logic into the system can be challenging when dealing with real product descriptions, not just numbers and samples.
 
-### Week of August 1 through August 7
+### Week of September 1 through September 7
 
 **What did I do last week?**
 
@@ -184,7 +184,7 @@ I am going to implement the model and logic to compare descriptions and characte
 
 Ensure the model works with optimal performance and adapt the project to meet new requirements.
 
-### Week of August 8 through August 14
+### Week of September 8 through September 14
 
 **What did I do last week?**
 
