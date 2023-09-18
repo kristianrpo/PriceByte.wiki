@@ -142,7 +142,7 @@ This week I am going to start coding the initial state of the project and talk w
 
 There may be obstacles in the way like the building of the structure of the entire software and then for the team to be able to work in the same code managing git and Github, in addition it may be obstacles when start implementing functionalities into the software
 
-### Week of August 18 through August 25
+### Week of August 18 through August 24
 
 **What did I do last week?**
 
@@ -156,7 +156,7 @@ This week im going to continue working in the functionalities hoping that at the
 
 It may be an obstacle implementing the functionalities and joining them into the hole project, looking for these to work and fix well together
 
-### Week of August 26 through August 1
+### Week of August 25 through August 31
 
 **What did I do last week?**
 
@@ -170,7 +170,7 @@ This week, I will decide on the appropriate tool and model for the project based
 
 Managing data and implementing logic into the system can be challenging when dealing with real product descriptions, not just numbers and samples.
 
-### Week of August 2 through August 8
+### Week of August 1 through August 7
 
 **What did I do last week?**
 
@@ -183,6 +183,20 @@ I am going to implement the model and logic to compare descriptions and characte
 **Are there any obstacle in the way ?**
 
 Ensure the model works with optimal performance and adapt the project to meet new requirements.
+
+### Week of August 8 through August 14
+
+**What did I do last week?**
+
+Last week I worked into filling the database and fixing details about my requirements and talking with my team to prepare the presentation 
+
+**What am I going to do this week?**
+
+I am going to prepare the MVP for this sprint, showing my part and fixing bugs for an excellent presentation.
+
+**Are there any obstacle in the way ?**
+
+I have to Ensure the model works under the parameters we chose and adapting the actual version to the next requirements I will do.
 
 # Kristian Restrepo Osorio
 
