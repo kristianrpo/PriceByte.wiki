@@ -11,3 +11,14 @@
 ### What should we stop doing (process problems and bottlenecks)?
 - We should stop holding unplanned meetings, and start being more strict with the timetables set by the team for weekly meetings.
 - We should give each other better feedback on the processes we are undertaking, and not be focused solely on the corresponding tasks individually.
+
+# Sprint 2
+### What should we continue to do (best practices)?
+- We should remain committed to the project, ensuring a sense of ownership and producing high-quality work that does not negatively impact the rest of the team. Each individual must contribute 100%.
+- We should continue to hold retrospectives to receive feedback on each other's work, identifying areas for improvement, fixing, changing, and enhancing.
+### What should we start doing (process improvements)?
+- To enhance the quality of our weekly meetings, we should concentrate on conversing about our particular requirements rather than general aspects of the project. This approach will enable us to have a more precise comprehension of our advancement.
+- We should schedule dates to complete requirements before the delivery date, allowing time for fixes, changes, and improvements.
+### What should we stop doing (process problems and bottlenecks)?
+- We need better management of repository changes to maintain an accurate history and avoid issues with previous project versions.
+- We need to take spelling seriously, be vigilant, and pay attention to details.
