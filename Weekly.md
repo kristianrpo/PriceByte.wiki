@@ -71,7 +71,7 @@ This week I am going to finish the commentary section for clients in front and b
 
 At this sprint there are some problems with some pulls of the project because sometimes it is not posible to merge the main version of the project and we have to do it manually.
 
-### Week of August 31 through September 5
+### Week of September 1 through September 7
 
 **What did I do last week?**
 
@@ -84,7 +84,7 @@ This week I have to do the commentary section again and do the login and registe
 
 At this point there is important the time of the sprint because I have a lot of work to do.
 
-### Week of September 5 through September 12
+### Week of September 8 through September 14
 
 **What did I do last week?**
 
