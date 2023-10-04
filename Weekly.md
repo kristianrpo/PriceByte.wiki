@@ -198,6 +198,52 @@ I am going to prepare the MVP for this sprint, showing my part and fixing bugs f
 
 I have to Ensure the model works under the parameters we chose and adapting the actual version to the next requirements I will do.
 
+### Week of September 15 through September 21
+
+**What did I do last week?**
+
+We had the presentation, so we worked a lot into preparing it and making sure everything worked very well, also we did the retrospective
+
+**What am I going to do this week?**
+
+I will start thinking about how to implement the next requirement I am in charge of, the “Favorite products section” so I will start planning it because the requirement that goes next is 
+
+based on this I have to have done this one before implementing the last one. 
+
+**Are there any obstacles in the way?**
+
+Yes, there is a big obstacle to adapting my idea of doing it into the project and making sure everything fits well together
+
+### Week of September 22 through September 28
+
+**What did I do last week?**
+
+Last week I worked on the requirement of the “Favorite products section” 
+
+**What am I going to do this week?**
+
+I will keep working on the favorite products section and once I finish that start implementing the last requirement I'm in charge of to leave everything up to date
+
+**Are there any obstacles in the way?**
+
+I have encountered some problems adapting and making the favorite product section because I have to implement new things in models and views, creating an instance of each client while it's logged, 
+
+this is to allow each client to have their section with their products.
+
+### Week of September 29 through October 5
+
+**What did I do last week?**
+
+Last week I worked on coding the favorite product section and making it functional in the project.
+
+**What am I going to do this week?**
+
+I will work on improving the deployment diagram for the next delivery making it more specific and clear, also I will continue working on having done the favorite product section.
+
+**Are there any obstacles in the way?**
+
+I am having trouble with the requirement, especially in the creation of an instance for each client logged, and also relating 2 models to each other “Client” and “Product”. I asked Juan (Team member 8 semester) if he could help me with this.
+
 # Kristian Restrepo Osorio
 
 ### Week of July 28 through August 3
