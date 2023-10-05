@@ -358,3 +358,17 @@ This week I am faced with the problem that I don't have much knowledge about the
 **Are there any obstacles in the way?**
 
 This week I have no obstacle to carry out what I have proposed, since practically everything is done to expose on Thursday, and I just have to fix and add small details for a better user experience in the use of the web application.
+
+### Week of September 15 through September 21
+
+**What did I do last week?**
+
+Last week I fixed functional problems and certain visual aspects in the application that were not applied correctly. In addition I also created a filter to organize the product search according to its overall rating, generating an average of the ratings for price, quality and warranty, and finally, generating an average of the three mentioned above.
+
+**What am I going to do this week?**
+
+This week I will correct some spelling mistakes in the application found during the presentation, and I will also allow the user to visualize the general average that each product has according to its rating, and the stars that it has according to this average, thus, verifying the functionality that was created previously to organize by rating.
+
+**Are there any obstacles in the way?**
+
+This week I don't have any obstacle that gets in my way, the only thing that generates me some uncertainty is how to assign the number of stars according to the rating, but with thinking about the problem for a while I know I can solve it.
