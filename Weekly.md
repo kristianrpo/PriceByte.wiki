@@ -386,3 +386,20 @@ This week I will work on the creation of the comments section, where the user wi
 **Are there any obstacles in the way?**
 
 To achieve my goals I have the problem that I do not understand very well how authentication works and the generic functions that django has for user login, since I need to access the attributes of the user's class to get their username and to present it in the comments section, since the rest of the data if I can easily access them from the table that stores the comments. But with the help of Luisa, who is the one who took care of the login and user registration process, it can be solved. 
+
+### Week of September 29 through October 5
+
+**What did I do last week?**
+
+The previous week:
+- I created the comments section for each of the products.
+- I studied the documentation provided by the students of the subject "project management" on how to automate the process of uploading the products on behalf of the customers, that is, how to allow the seller to upload an excel with all their products and be recorded on the platform without having to do it one by one.
+
+**What am I going to do this week?**
+
+This week I will start working on the points of deliverable #3, specifically on the refinement of the component diagram, and on ideas of the slogan of our application. In addition, I will start preparing the Pitch for the next presentation.
+
+**Are there any obstacles in the way?**
+
+This week, I feel that there are some concepts of the component diagram that are still not completely clear to me, which prevents me from comfortably diagramming our application.
+
