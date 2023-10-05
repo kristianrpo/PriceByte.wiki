@@ -372,3 +372,17 @@ This week I will correct some spelling mistakes in the application found during 
 **Are there any obstacles in the way?**
 
 This week I don't have any obstacle that gets in my way, the only thing that generates me some uncertainty is how to assign the number of stars according to the rating, but with thinking about the problem for a while I know I can solve it.
+
+### Week of September 22 through September 28
+
+**What did I do last week?**
+
+Last week I corrected spelling errors in our application and made a feature that allows the user to search for products to see the overall average that has each of these according to the rating given by users.
+
+**What am I going to do this week?**
+
+This week I will work on the creation of the comments section, where the user will be able to see the rating that each user generated about a specific product (the rating of the price, quality and warranty) and also the description of the product and the reason for those ratings, allowing the user another way to make informed decisions.
+
+**Are there any obstacles in the way?**
+
+To achieve my goals I have the problem that I do not understand very well how authentication works and the generic functions that django has for user login, since I need to access the attributes of the user's class to get their username and to present it in the comments section, since the rest of the data if I can easily access them from the table that stores the comments. But with the help of Luisa, who is the one who took care of the login and user registration process, it can be solved. 
