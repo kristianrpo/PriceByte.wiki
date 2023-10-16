@@ -7,3 +7,13 @@
 
 
 ### 1.3. Data Model
+
+### 1.3.1 Data Dictionary
+
+# 2. Corporate Image 
+
+# 3. Repository
+
+# 4. Video
+
+# 5. Project Management
