@@ -6,6 +6,7 @@
 ### 1.2. Component Diagram
 
 ### 1.3. Data Model
+<blockquote class="imgur-embed-pub" lang="en" data-id="ym0zdtB"><a href="//imgur.com/ym0zdtB"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 [img](https://i.imgur.com/ym0zdtB.png)
 [Imgur](https://imgur.com/Ow5o4SQ)
 [Imgur](https://imgur.com/Kn7rETU)
