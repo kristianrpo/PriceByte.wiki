@@ -6,15 +6,13 @@
 ### 1.2. Component Diagram
 
 ### 1.3. Data Model
-![image](https://github.com/kristianrpo/PriceByte/assets/140737661/947cbe16-7add-4d7e-8788-a847008260f0)
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/42efafc5-d246-4841-997b-cad0e283ef85)
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/e57309f6-4847-450c-8111-d7d52a3e8f51)
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/53ef51a8-b729-4b82-a179-00d3c8924fa4)
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/58780302-12fe-4f88-9b40-c97e92f5159b)
 
-[img]https://i.imgur.com/lvfEmAq.png[/img]
-[img](https://i.imgur.com/ym0zdtB.png)
-[Imgur](https://imgur.com/Ow5o4SQ)
-[Imgur](https://imgur.com/Kn7rETU)
-[Imgur](https://imgur.com/3FuCy2t)
-[Imgur](https://imgur.com/zPa0Ukb)
-[Imgur](https://imgur.com/lvfEmAq)
+
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/947cbe16-7add-4d7e-8788-a847008260f0)
 
 
 ### 1.3.1 Data Dictionary
