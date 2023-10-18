@@ -466,3 +466,16 @@ This week I will start working on the points of deliverable #3, specifically on 
 
 This week, I feel that there are some concepts of the component diagram that are still not completely clear to me, which prevents me from comfortably diagramming our application.
 
+### Week of October 6 through October 12
+
+**What did I do last week?**
+
+Last week I did the refinement of the component diagram, prepared the pitch, contributed with ideas for the slogan, and did my part of the video, where I expose the pitch and show the functional advances I made in the sprint.
+
+**What am I going to do this week?**
+
+This week I am going to implement the Slogan we chose inside the application, specifically in the creation of a footer, where I am also going to add a functionality so that the users can communicate and give feedback to the platform administrators by sending an email, using an API called "Formspree", which allows to send emails automatically.
+
+**Are there any obstacles in the way?**
+
+The most complicated problem I have for this week is learning how to use the "Formspree" API, since it is a totally new service for me, and I have never used similar things to perform this kind of functionalities.
