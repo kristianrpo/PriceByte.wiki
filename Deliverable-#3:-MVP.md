@@ -80,10 +80,12 @@ The target audience for PriceByte encompasses technologically aware individuals,
 This are the PriceByte´s screenshots in which appears the footer, navbar and images of the main interfaces. 
 
 **Footer**
-![https://i.imgur.com/9EfjC71.png](Footer)
+
+![FOOTER](https://i.imgur.com/9EfjC71.png)
 
 **NavBar**
-![https://i.imgur.com/vhanaAE.png](Navbar)
+
+![navbar](https://i.imgur.com/vhanaAE.png)
 
 **Main interfaces**
 ![SELLER_MAIN_INTERFACE](https://i.imgur.com/D2HNiGG.png)
