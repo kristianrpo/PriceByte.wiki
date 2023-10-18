@@ -1,5 +1,4 @@
 # 1. Architecture & Data
-<font color="#2c4a52">Este texto tiene un color personalizado.</font>
 
 ### 1.1. Deployment Diagram
 PriceByte's deployment diagram illustrates the physical arrangement of software and hardware components, showcasing a robust and scalable architecture designed to deliver a seamless and responsive user experience.
