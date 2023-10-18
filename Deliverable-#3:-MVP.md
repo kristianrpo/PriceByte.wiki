@@ -38,8 +38,26 @@ Este color crea un contraste efectivo con los tonos de azul y gris de la paleta,
 En resumen, la paleta de colores que has seleccionado para tu aplicación web de venta de productos tecnológicos es equilibrada y funcional. Los tonos de azul inspiran confianza y profesionalismo, el gris claro agrega neutralidad y simplicidad, y el blanco amarillento aporta luminosidad. En conjunto, estos colores pueden ayudar a crear una experiencia de usuario atractiva y confiable, lo que es esencial para el éxito de una tienda en línea.
 
 **Slogan**
+
 Compra inteligente, compra con PriceByte.
+
 **Target Audience**
+
+Technologically aware young people and adults, between the ages of 12 and 70, without visual limitations, with an internet connection and a computer. Must also be able to read and write in Spanish.
+
+**Screenshots**
+
+**Footer**
+![Footer](https://i.imgur.com/9EfjC71.png)
+
+**NavBar**
+![https://i.imgur.com/vhanaAE.png](Navbar)
+
+**Main interfaces**
+![SELLER_MAIN_INTERFACE](https://i.imgur.com/D2HNiGG.png)
+![SELLER_STATISTIC_MAIN_INTERFACE](https://i.imgur.com/5KhmUM4.png)
+![SEARCH_PRODUCT](https://i.imgur.com/BgG3BMC.png)
+![VIEW_PRODUCTS](https://i.imgur.com/BlsYWkW.png)
 # 3. Repository
 
 # 4. Video
