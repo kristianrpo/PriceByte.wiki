@@ -30,7 +30,7 @@ Este color crea un contraste agradable con el azul oscuro, lo que ayuda a destac
 El gris claro es un color neutral que aporta equilibrio y simplicidad al diseño. En una tienda de productos tecnológicos, puede utilizarse para resaltar la información de productos y precios sin distraer la atención del usuario.
 También es útil en áreas de texto, como descripciones de productos o políticas de la tienda, ya que facilita la lectura.
 
-<span style = "color: #f4ebdb">#f4ebdb (Blanco Amarillento):</span>
+<font color = "#f4ebdb">#f4ebdb (Blanco Amarillento):</font>
 
 El blanco amarillento es un tono cálido y acogedor que aporta luminosidad a la aplicación. Puede utilizarse como color de fondo para resaltar áreas de contenido importante, como las imágenes de los productos.
 Este color crea un contraste efectivo con los tonos de azul y gris de la paleta, lo que ayuda a que los elementos clave se destaquen y sean más visibles para los usuarios.
