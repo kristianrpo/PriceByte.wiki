@@ -479,3 +479,18 @@ This week I am going to implement the Slogan we chose inside the application, sp
 **Are there any obstacles in the way?**
 
 The most complicated problem I have for this week is learning how to use the "Formspree" API, since it is a totally new service for me, and I have never used similar things to perform this kind of functionalities.
+
+### Week of October 13 through October 19
+
+**What did I do last week?**
+
+The previous week I implemented a footer where the Slogan of the application is reflected, also inside the same footer I implemented the functionality to send an email automatically to the application administrators to give feedback to the users and continuously improve the application.
+
+**What am I going to do this week?**
+
+This week I will correct visual and functional errors in the application, I will create a new functionality of notifications, where the seller will be able to see if he has new comments on his products and I will also make the last filter called "PriceByte Recommendation", where both the price and the product ratings are prioritized and the products are shown in that order of importance.
+
+**Are there any obstacles in the way?**
+
+The main problem I have to deal with this week is to be very careful with the functional, visual, spelling, etc. errors that are in the application, since it is difficult to identify each of them without anything escaping.
+
