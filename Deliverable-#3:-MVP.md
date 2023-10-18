@@ -7,11 +7,11 @@
 
 ### 1.3. Data Model
 [img](https://i.imgur.com/ym0zdtB.png)
-![Imgur](https://imgur.com/Ow5o4SQ)
-![Imgur](https://imgur.com/Kn7rETU)
-![Imgur](https://imgur.com/3FuCy2t)
-![Imgur](https://imgur.com/zPa0Ukb)
-![Imgur](https://imgur.com/lvfEmAq)
+[Imgur](https://imgur.com/Ow5o4SQ)
+[Imgur](https://imgur.com/Kn7rETU)
+[Imgur](https://imgur.com/3FuCy2t)
+[Imgur](https://imgur.com/zPa0Ukb)
+[Imgur](https://imgur.com/lvfEmAq)
 
 
 ### 1.3.1 Data Dictionary
