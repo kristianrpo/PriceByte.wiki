@@ -6,7 +6,7 @@
 ### 1.2. Component Diagram
 
 ### 1.3. Data Model
-![img](https://i.imgur.com/ym0zdtB.png)
+[img](https://i.imgur.com/ym0zdtB.png)
 ![Imgur](https://imgur.com/Ow5o4SQ)
 ![Imgur](https://imgur.com/Kn7rETU)
 ![Imgur](https://imgur.com/3FuCy2t)
