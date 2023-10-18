@@ -36,7 +36,9 @@ The PriceByte logo features a clean, modern design with a distinctive icon that 
 **COLOR PALETTE**
 ![COLOR_PALETTE](https://i.imgur.com/WqSF8eY.jpg)
 
-<span style = "color: #2c4a52">#2c4a52 (Azul Oscuro):</span>
+<span style="color:#2c4a52;">#2c4a52 (Azul Oscuro):</span>
+
+
 
 El azul oscuro es un color que evoca confianza y profesionalismo. Es comúnmente asociado con la tecnología y la innovación. En el contexto de una tienda de productos tecnológicos, el azul oscuro comunica seguridad y estabilidad, lo que es importante para ganar la confianza de los usuarios, especialmente cuando se trata de transacciones en línea.
 Este tono de azul también se utiliza comúnmente en interfaces de software, por lo que los usuarios pueden sentirse más familiarizados con la aplicación.
