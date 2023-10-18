@@ -96,6 +96,69 @@ This week I am going to work into the statistics for the page.
 
 At this time I don't see any obstacle but again we have to take care with the versions of the project.
 
+
+### Week of September 15 through September 21
+
+**What did I do last week?**
+
+This weeek I started the analytic section of the page, I made only one chart.
+
+**What am I going to do this week?**
+This week I am going to do more in the analytic section, and I also I have to correct more parts thet I have made before.
+**Are there any obstacle in the way ?**
+
+Maybe is difficult in some cases the versions of the project.
+
+### Week of September 22 through September 28
+
+**What did I do last week?**
+
+This week I planned some charts or analysis I could made into the section and also I correct the parts that had a feedback.
+
+**What am I going to do this week?**
+This week I am going to implement the charts.
+
+**Are there any obstacle in the way ?**
+I do not see any obstacle.
+
+### Week of September 29 through October 5
+
+**What did I do last week?**
+During the week I implemented some charts and worked into the front of them.
+
+**What am I going to do this week?**
+This week I am going to work into a new section for prices.
+
+**Are there any obstacle in the way ?**
+I do not see any obstacle.
+
+### Week of October 6 through October 12
+
+**What did I do last week?**
+
+During the week I finished the prices section.
+
+**What am I going to do this week?**
+
+During the week I will start putting tables in which products are labeled and recommendations are made.
+
+**Are there any obstacle in the way ?**
+I do not see any obstacle.
+
+### Week of October 13 through October 19
+
+**What did I do last week?**
+
+During the week I made the commentaries for all charts and also I made the option to download reports.
+
+**What am I going to do this week?**
+
+I will wait the feeding of this week.
+
+**Are there any obstacle in the way ?**
+I do not see any obstacle.
+
+
 # Nicolás Hurtado
 
 ### Week of July 28 through August 3
