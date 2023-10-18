@@ -48,7 +48,7 @@ Technologically aware young people and adults, between the ages of 12 and 70, wi
 **Screenshots**
 
 **Footer**
-![Footer](https://i.imgur.com/9EfjC71.png)
+![https://i.imgur.com/9EfjC71.png](Footer)
 
 **NavBar**
 ![https://i.imgur.com/vhanaAE.png](Navbar)
