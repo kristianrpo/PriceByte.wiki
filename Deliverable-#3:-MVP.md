@@ -6,6 +6,8 @@
 ### 1.2. Component Diagram
 
 ### 1.3. Data Model
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/947cbe16-7add-4d7e-8788-a847008260f0)
+
 [img]https://i.imgur.com/lvfEmAq.png[/img]
 [img](https://i.imgur.com/ym0zdtB.png)
 [Imgur](https://imgur.com/Ow5o4SQ)
