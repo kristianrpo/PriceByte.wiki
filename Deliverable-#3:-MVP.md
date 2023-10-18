@@ -1,7 +1,7 @@
 # 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-![img](https://imgur.com/ZVH8hJz.png)
+![img](https://imgur.com/bL1B16G.png)
 
 ### 1.2. Component Diagram
 
