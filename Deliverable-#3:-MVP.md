@@ -9,6 +9,9 @@ PriceByte's deployment diagram illustrates the physical arrangement of software 
 ### 1.3. Data Model
 PriceByte's data model serves as the foundation for organizing and managing information within the system. It provides a structured representation of the relationships between different entities, ensuring efficient storage, retrieval, and manipulation of data.
 
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/2b131f6e-8825-4bbb-b3cf-0442702a1b5d)
+
+
 ### 1.3.1 Data Dictionary
 The PriceByte Data Dictionary provides a comprehensive reference guide for the various tables and fields within the database, ensuring a standardized understanding of the data architecture.
 
