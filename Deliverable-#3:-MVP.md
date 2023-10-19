@@ -30,14 +30,14 @@ The PriceByte Data Dictionary provides a comprehensive reference guide for the v
 # 2. Corporate Image
 
 
-### 2.1 Logo
+### 2.1. Logo
 PriceByte is committed to being a leading, innovative platform in the online shopping space. The corporate image reflects a balance between technological sophistication, user-centric design, and a commitment to delivering value to customers.
 
 The PriceByte logo features a clean, modern design with a distinctive icon that symbolizes the convergence of technology and shopping.
 
 ![PRICEBYTE LOGO](https://i.imgur.com/iwImG5T.jpg)
 
-### 2.2 Color palette
+### 2.2. Color palette
 ![COLOR_PALETTE](https://i.imgur.com/WqSF8eY.jpg)
 
 **#2c4a52 (Dark Blue):**
@@ -58,17 +58,17 @@ Yellowish white is a warm and welcoming tone that adds brightness to the applica
 
 In summary, the color palette you have selected for your web application for selling tech products is balanced and functional. The blue tones inspire confidence and professionalism, light gray adds neutrality and simplicity, and yellowish white brings brightness. Together, these colors can help create an attractive and reliable user experience, which is essential for the success of an online store.
 
-### 2.3 Slogan
+### 2.3. Slogan
 
 The PriceByte slogan, "Compra inteligente, compra con PriceByte," serves as a succinct and powerful statement that captures the core mission and value proposition of the platform. 
 
 
 
-### 2.4 Target Audience
+### 2.4. Target Audience
 
 The target audience for PriceByte encompasses technologically aware individuals, both young people and adults, ranging from 12 to 70 years old. This audience should possess a computer with internet connectivity and read and write in Spanish. Excluding those with visual limitations, PriceByte aims to cater to users familiar with technology, ensuring an age-diverse demographic. User testing will focus on assessing technological proficiency, internet access, and language capabilities in Spanish. Continuous feedback loops will be established to refine the user experience, and the criteria will adapt to evolving technology and user preferences, ensuring PriceByte remains user-friendly and accessible within the specified demographic.
 
-### 2.5 Screenshots
+### 2.5. Screenshots
 This are the PriceByte´s screenshots in which appears the footer, navbar and images of the main interfaces. 
 
 #### 2.5.1 Footer
