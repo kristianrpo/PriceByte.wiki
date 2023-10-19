@@ -13,7 +13,7 @@ PriceByte's data model serves as the foundation for organizing and managing info
 ![image](https://github.com/kristianrpo/PriceByte/assets/140737661/2b131f6e-8825-4bbb-b3cf-0442702a1b5d)
 
 
-### 1.3.1 Data Dictionary
+#### 1.3.1 Data Dictionary
 The PriceByte Data Dictionary provides a comprehensive reference guide for the various tables and fields within the database, ensuring a standardized understanding of the data architecture.
 
 ![image](https://github.com/kristianrpo/PriceByte/assets/140737661/42efafc5-d246-4841-997b-cad0e283ef85)
