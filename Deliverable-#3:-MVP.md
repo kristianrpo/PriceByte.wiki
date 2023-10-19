@@ -94,3 +94,7 @@ This are the PriceByte´s screenshots in which appears the footer, navbar and im
 # 4. Video
 
 # 5. Project Management
+### 5.1 Backlog
+[Backlog](https://github.com/users/kristianrpo/projects/1)<br/>
+### 5.2 Weekly Meetings
+[Weekly](https://github.com/kristianrpo/PriceByte/wiki/Weekly)<br/>
