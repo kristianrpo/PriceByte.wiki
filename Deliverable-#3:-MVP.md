@@ -13,7 +13,7 @@ PriceByte's data model serves as the foundation for organizing and managing info
 ![image](https://github.com/kristianrpo/PriceByte/assets/140737661/2b131f6e-8825-4bbb-b3cf-0442702a1b5d)
 
 
-#### 1.3.1 Data Dictionary
+#### 1.3.1. Data Dictionary
 The PriceByte Data Dictionary provides a comprehensive reference guide for the various tables and fields within the database, ensuring a standardized understanding of the data architecture.
 
 ![image](https://github.com/kristianrpo/PriceByte/assets/140737661/42efafc5-d246-4841-997b-cad0e283ef85)
@@ -71,24 +71,24 @@ The target audience for PriceByte encompasses technologically aware individuals,
 ### 2.5. Screenshots
 This are the PriceByte´s screenshots in which appears the footer, navbar and images of the main interfaces. 
 
-#### 2.5.1 Footer
+#### 2.5.1. Footer
 
 ![FOOTER](https://i.imgur.com/9EfjC71.png)
 
-#### 2.5.2 NavBar
+#### 2.5.2. NavBar
 
 ![navbar](https://i.imgur.com/vhanaAE.png)
 
-#### 2.5.3 Main interfaces
+#### 2.5.3. Main interfaces
 ![SELLER_MAIN_INTERFACE](https://i.imgur.com/D2HNiGG.png)
 ![SELLER_STATISTIC_MAIN_INTERFACE](https://i.imgur.com/5KhmUM4.png)
 ![SEARCH_PRODUCT](https://i.imgur.com/BgG3BMC.png)
 ![VIEW_PRODUCTS](https://i.imgur.com/BlsYWkW.png)
 
 # 3. Repository
-[README FILE](https://github.com/kristianrpo/PriceByte/blob/main/README.md)
+[Readme](https://github.com/kristianrpo/PriceByte/blob/main/README.md)
 # 4. Video
-
+[Video](https://vimeo.com/875827257?share=copy)
 # 5. Project Management
 ### 5.1. Backlog
 [Backlog](https://github.com/users/kristianrpo/projects/1)<br/>
