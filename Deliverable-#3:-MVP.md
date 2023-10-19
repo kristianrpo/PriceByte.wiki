@@ -88,8 +88,9 @@ This are the PriceByte´s screenshots in which appears the footer, navbar and im
 ![SELLER_STATISTIC_MAIN_INTERFACE](https://i.imgur.com/5KhmUM4.png)
 ![SEARCH_PRODUCT](https://i.imgur.com/BgG3BMC.png)
 ![VIEW_PRODUCTS](https://i.imgur.com/BlsYWkW.png)
-# 3. Repository
 
+# 3. Repository
+[README FILE](https://github.com/kristianrpo/PriceByte/blob/main/README.md)
 # 4. Video
 
 # 5. Project Management
