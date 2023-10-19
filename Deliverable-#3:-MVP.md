@@ -5,6 +5,7 @@ PriceByte's deployment diagram illustrates the physical arrangement of software 
 ![img](https://imgur.com/bL1B16G.png)
 
 ### 1.2. Component Diagram
+![COMPONENT_DIAGRAM](https://i.imgur.com/PTpVBoj.jpg)
 
 ### 1.3. Data Model
 PriceByte's data model serves as the foundation for organizing and managing information within the system. It provides a structured representation of the relationships between different entities, ensuring efficient storage, retrieval, and manipulation of data.
