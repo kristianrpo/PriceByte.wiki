@@ -30,14 +30,14 @@ The PriceByte Data Dictionary provides a comprehensive reference guide for the v
 # 2. Corporate Image
 
 
-**LOGO**
+### 2.1 LOGO
 PriceByte is committed to being a leading, innovative platform in the online shopping space. The corporate image reflects a balance between technological sophistication, user-centric design, and a commitment to delivering value to customers.
 
 The PriceByte logo features a clean, modern design with a distinctive icon that symbolizes the convergence of technology and shopping.
 
 ![PRICEBYTE LOGO](https://i.imgur.com/iwImG5T.jpg)
 
-**COLOR PALETTE**
+### 2.2 COLOR PALETTE
 ![COLOR_PALETTE](https://i.imgur.com/WqSF8eY.jpg)
 
 <span style="color:#2c4a52;">#2c4a52 (Azul Oscuro):</span>
@@ -67,28 +67,28 @@ En resumen, la paleta de colores que has seleccionado para tu aplicación web de
 
 
 
-**Slogan**
+### 2.3 Slogan
 
 The PriceByte slogan, "Compra inteligente, compra con PriceByte," serves as a succinct and powerful statement that captures the core mission and value proposition of the platform. 
 
 
 
-**Target Audience**
+### 2.4 Target Audience
 
 The target audience for PriceByte encompasses technologically aware individuals, both young people and adults, ranging from 12 to 70 years old. This audience should possess a computer with internet connectivity and read and write in Spanish. Excluding those with visual limitations, PriceByte aims to cater to users familiar with technology, ensuring an age-diverse demographic. User testing will focus on assessing technological proficiency, internet access, and language capabilities in Spanish. Continuous feedback loops will be established to refine the user experience, and the criteria will adapt to evolving technology and user preferences, ensuring PriceByte remains user-friendly and accessible within the specified demographic.
 
-**Screenshots**
+### 2.5 Screenshots
 This are the PriceByte´s screenshots in which appears the footer, navbar and images of the main interfaces. 
 
-**Footer**
+#### 2.5.1 Footer
 
 ![FOOTER](https://i.imgur.com/9EfjC71.png)
 
-**NavBar**
+#### 2.5.2 NavBar
 
 ![navbar](https://i.imgur.com/vhanaAE.png)
 
-**Main interfaces**
+#### 2.5.3 Main interfaces
 ![SELLER_MAIN_INTERFACE](https://i.imgur.com/D2HNiGG.png)
 ![SELLER_STATISTIC_MAIN_INTERFACE](https://i.imgur.com/5KhmUM4.png)
 ![SEARCH_PRODUCT](https://i.imgur.com/BgG3BMC.png)
