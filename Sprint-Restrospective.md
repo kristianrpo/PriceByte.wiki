@@ -25,9 +25,9 @@
 
 # Sprint 3
 ### What should we continue to do (best practices)?
-- We should work on our own tasks while also providing feedback and support to others. This boosts productivity and fosters commitment to the project.
-- Working on project details is crucial; commitment to those enhances value.
-- We should maintain good communication and relations among team members. This facilitates work and creates a sense of belonging.
+-We should work on our own tasks while also providing feedback and support to others. This boosts productivity and fosters commitment to the project.
+-Working on project details is crucial; commitment to those enhances value.
+-We should maintain good communication and relations among team members. This facilitates work and creates a sense of belonging.
 
 ### What should we start doing (process improvements)?
 -We need to start commenting on some functionalities of the project. Adding clear and informative comments to our codebase is essential for improving code maintainability and understanding. 
