@@ -1,5 +1,8 @@
 # 1. Project requirements
+![img](https://imgur.com/ObpQ95v.png)
+
 # 2. Poster
+
 # 3. Architecture & Data
 
 ### 3.1. Data Model
