@@ -1,1 +1,21 @@
-a
+# 1. Project requirements
+# 2. Poster
+# 3. Architecture & Data
+
+### 3.1. Data Model
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/2b131f6e-8825-4bbb-b3cf-0442702a1b5d)
+
+### 3.2. Component Diagram
+![COMPONENT_DIAGRAM](https://i.imgur.com/PTpVBoj.jpg)
+
+### 3.3. Deployment Diagram
+![img](https://imgur.com/bL1B16G.png)
+
+# 4. Usability analysis
+# 5. Repository
+# 6. Video
+# 7. Project Management
+### 7.1. Backlog
+### 7.2. Weekly Meetings
+
+
