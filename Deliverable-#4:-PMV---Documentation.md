@@ -2,6 +2,7 @@
 ![img](https://imgur.com/ObpQ95v.png)
 
 # 2. Poster
+![Poster](https://i.imgur.com/1LTnH33.jpg)
 
 # 3. Architecture & Data
 
