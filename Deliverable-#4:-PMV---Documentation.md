@@ -18,6 +18,8 @@
 ![img](https://imgur.com/FYErmNF.png)
 
 # 5. Repository
+[Readme](https://github.com/kristianrpo/PriceByte/blob/main/README.md)
+
 # 6. Video
 # 7. Project Management
 
