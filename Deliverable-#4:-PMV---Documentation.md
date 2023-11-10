@@ -20,7 +20,11 @@
 # 5. Repository
 # 6. Video
 # 7. Project Management
+
 ### 7.1. Backlog
+[Backlog](https://github.com/users/kristianrpo/projects/1)<br/>
+
 ### 7.2. Weekly Meetings
+[Weekly](https://github.com/kristianrpo/PriceByte/wiki/Weekly)<br/>
 
 
