@@ -494,3 +494,46 @@ This week I will correct visual and functional errors in the application, I will
 
 The main problem I have to deal with this week is to be very careful with the functional, visual, spelling, etc. errors that are in the application, since it is difficult to identify each of them without anything escaping.
 
+### Week of October 20 through October 26
+
+** What did I do last week?**
+
+Last week I corrected visual and functional errors of the application, I also created two new functionalities, one where the seller can see when someone comments his products with a notification, and I also created a filter called "PriceByte Recommendation", where both the price and the ratings of a product are prioritized.
+
+**What am I going to do this week?**
+
+This week I'm going to make responsive the views of: product search, search using NLP, top products view related to the search and all related products view. In addition to fix some visual errors that are in the platform.
+
+**Are there any obstacles in the way?**
+
+I don't have much knowledge about how to make a page responsive so that it looks good on cell phones, but I will search and I will find out how to do it.
+
+
+### Week of October 27 through November 2
+
+** What did I do last week?**
+
+Last week I made responsive some sections of the application, I made a media query for each section to organize the mobile elements, specifically the product search, the search using NLP, the view containing the top products related to the search, and the view showing all the products in general. In addition, I corrected some visual problems that we had not noticed as a team.
+
+**What am I going to do this week?**
+
+This week I will organize the sections of: product detail, user login, user registration, favorite products and view where the comment is made, so that they can be seen correctly on mobile.
+
+**Are there any obstacles in the way?**
+
+While trying to make things responsive the previous week, I realized that I have to be very creative to place the elements in a new way, and make it look "pretty", which personally is very difficult for me, but I will try to be as creative as possible.
+
+
+### Week of November 3 through November 9
+
+** What did I do last week?**
+
+Last week I organized some sections so that they can be seen from the cell phone, such as the details of each product, the user login and registration, the favorite products section and the view where comments are made.
+
+**What am I going to do this week?**
+
+This week I will organize the mobile elements of the sections: seller home page, create product, edit product, delete product, price recommendation for sellers and the seller statistics section. In addition, I will also do item #2 of the final submission of the course, and I will also do my part of the video.
+
+**Are there any obstacles in the way?**
+
+I realized that it is not enough to simply perform a media query for each section to accommodate the mobile objects, as sometimes it does not look right, but I will make the necessary modifications to make it work with a media query for all cell phones in the browser inspector view. Since, although I would like to, I don't have enough time to make media queries for each of the sizes in each section.
