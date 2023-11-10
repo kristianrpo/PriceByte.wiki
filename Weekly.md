@@ -496,7 +496,7 @@ The main problem I have to deal with this week is to be very careful with the fu
 
 ### Week of October 20 through October 26
 
-** What did I do last week?**
+**What did I do last week?**
 
 Last week I corrected visual and functional errors of the application, I also created two new functionalities, one where the seller can see when someone comments his products with a notification, and I also created a filter called "PriceByte Recommendation", where both the price and the ratings of a product are prioritized.
 
@@ -511,7 +511,7 @@ I don't have much knowledge about how to make a page responsive so that it looks
 
 ### Week of October 27 through November 2
 
-** What did I do last week?**
+**What did I do last week?**
 
 Last week I made responsive some sections of the application, I made a media query for each section to organize the mobile elements, specifically the product search, the search using NLP, the view containing the top products related to the search, and the view showing all the products in general. In addition, I corrected some visual problems that we had not noticed as a team.
 
@@ -526,7 +526,7 @@ While trying to make things responsive the previous week, I realized that I have
 
 ### Week of November 3 through November 9
 
-** What did I do last week?**
+**What did I do last week?**
 
 Last week I organized some sections so that they can be seen from the cell phone, such as the details of each product, the user login and registration, the favorite products section and the view where comments are made.
 
