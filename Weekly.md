@@ -363,7 +363,7 @@ I will start working seriously on the last requirement which is making a recomme
 
 Managing access to each user to their own products, so handling these sections and own products is usually complicated 
 
-### Week of November 3 through October 9
+### Week of November 3 through November 9
 
 **What did I do last week?**
 
