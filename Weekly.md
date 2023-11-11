@@ -307,6 +307,76 @@ I will work on improving the deployment diagram for the next delivery making it 
 
 I am having trouble with the requirement, especially in the creation of an instance for each client logged, and also relating 2 models to each other “Client” and “Product”. I asked Juan (Team member 8 semester) if he could help me with this.
 
+### Week of October 6 through October 12
+
+**What did I do last week?**
+
+Last week I got prepared for the presentation finishing details about my requirement, I finished the deliverable with the corrections to the deployment diagram I did in the last sprint
+
+**What am I going to do this week?**
+
+This week I decided also create a new template only for my favorite products to make it easier for the user to find them.
+
+**Are there any obstacles in the way?**
+
+It might be an obstacle to finding a way to recommend products without using AI, this is to make the app lighter
+
+### Week of October 13 through October 19
+
+**What did I do last week?**
+
+Last week I worked on the requirements, getting the favorite product section done for the presentation and I updated the Backlog 
+
+**What am I going to do this week?**
+
+I will leave everything done for next week's presentation, I will continue with the deliverable and advance to the last requirement
+
+**Are there any obstacles in the way?**
+
+Finding details to improve in the deployment diagram and implementing the management of objects (Products and Users) in Django are generating problems 
+
+### Week of October 20 through October 26
+
+**What did I do last week?**
+
+I left everything done for this week's presentation, I ended my part of the deliverable with fixings on the deployment diagram, backlog and making the video
+
+**What am I going to do this week?**
+
+We are going to present the advances we had, I am going to talk about the favorite product section and why was this implemented. its purposes and uses
+
+**Are there any obstacles in the way?**
+
+Nerves are always present when presenting so handling them will be the biggest obstacle this week
+
+### Week of October 27 through November 2
+
+**What did I do last week?**
+
+I presented my requirements in the presentation and we delivered the documentation
+
+**What am I going to do this week?**
+
+I will start working seriously on the last requirement which is making a recommendation system based on the favorite products, implementing a new section, and displaying those recommended products to the user
+
+**Are there any obstacles in the way?**
+
+Managing access to each user to their own products, so handling these sections and own products is usually complicated 
+
+### Week of November 3 through October 9
+
+**What did I do last week?**
+
+I worked on the last requirement and started to fill the deliverable number four
+
+**What am I going to do this week?**
+
+I will work on finishing the deliverable, the video, and the sections of the deliverable and I will leave the last requirement done
+
+**Are there any obstacles in the way?**
+
+The manage of some authentications and objects in Django is complex so i have to read documentation before start touching the code
+
 # Kristian Restrepo Osorio
 
 ### Week of July 28 through August 3
