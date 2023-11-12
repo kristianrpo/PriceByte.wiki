@@ -158,6 +158,11 @@ I will wait the feeding of this week.
 **Are there any obstacle in the way ?**
 I do not see any obstacle.
 
+### Week of October 20 through October 26
+**What did I do last week?**
+**What am I going to do this week?**
+During this week I am going to start searching how to upload CSV to the database of the project.
+**Is there any obstacles in the way?**
 
 # Nicolás Hurtado
 
