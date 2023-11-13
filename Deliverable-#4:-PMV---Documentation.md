@@ -22,6 +22,8 @@
 [Readme](https://github.com/kristianrpo/PriceByte/blob/main/README.md)
 
 # 6. Video
+[Video](https://vimeo.com/883850777?share=copy)
+
 # 7. Project Management
 
 ### 7.1. Backlog
