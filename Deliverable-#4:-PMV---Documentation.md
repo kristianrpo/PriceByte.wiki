@@ -7,7 +7,8 @@
 # 3. Architecture & Data
 
 ### 3.1. Data Model
-![image](https://github.com/kristianrpo/PriceByte/assets/140737661/2b131f6e-8825-4bbb-b3cf-0442702a1b5d)
+![image](https://github.com/kristianrpo/PriceByte/assets/140737661/1505a3db-eecc-4511-8eae-0f271f8395fb)
+
 
 ### 3.2. Component Diagram
 ![COMPONENT_DIAGRAM](https://i.imgur.com/PTpVBoj.jpg)
