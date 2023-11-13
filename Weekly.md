@@ -160,9 +160,27 @@ I do not see any obstacle.
 
 ### Week of October 20 through October 26
 **What did I do last week?**
+Last week we received the feedback so we only have the retrospective during this week.
 **What am I going to do this week?**
 During this week I am going to start searching how to upload CSV to the database of the project.
 **Is there any obstacles in the way?**
+During the week we started having more external things to do, so time could be a problem.
+
+### Week of October 27 through November 2
+**What did I do last week?**
+During last week I took a lot of information about how to upload a CSV to the database so I started coding.
+**What am I going to do this week?**
+I am going to finish the CSV part and rendering to the new home.
+**Is there any obstacles in the way?**
+It could be that some things could not be part in a normal csv like images and for example, to prevent mistakes, categories should be null.
+
+### Week of November 3 through November 9
+**What did I do last week?**
+During last week I finished the CSV upload part of the project.
+**What am I going to do this week?**
+During this week I will deploy the project.
+**Is there any obstacles in the way?**
+I don't think there could be a problem during the week.
 
 # Nicolás Hurtado
 
