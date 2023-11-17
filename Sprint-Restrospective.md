@@ -42,7 +42,20 @@
 # Sprint 4
 ### What should we continue to do (best practices)?
 
+- Continue effective communication among team members.
+
+- Maintain the practice of thorough testing prior to delivery.
+
+- Continue to celebrate individual and team achievements and recognition.
+
 ### What should we start doing (process improvements)?
+
+- Implement more frequent meetings (not just weekly) to address challenges and adjust strategies.
+
+- Incorporate feedback more often from users to guide development.
+
+- Initiate more structured code review sessions to improve code quality.
+
 
 ### What should we stop doing (process problems and bottlenecks)?
 
