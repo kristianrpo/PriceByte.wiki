@@ -39,5 +39,15 @@
 - We need to stop having a bad use of GitHub in some cases. It's essential that we improve our practices and ensure that our usage of GitHub is more effective and aligned with best practices to enhance our development process.
 - We need to stop accepting last-minute changes or additions to the sprint scope. Such late changes disrupt our planned work and lead to inefficiencies, scope creep, and potential quality issues.
 
+# Sprint 4
+### What should we continue to do (best practices)?
 
+### What should we start doing (process improvements)?
 
+### What should we stop doing (process problems and bottlenecks)?
+
+- Stop underestimating the time required for certain tasks; be more realistic in estimations.
+
+- Avoid procrastination in problem-solving; address obstacles more proactively.
+
+- Stop relying solely on one person for certain critical tasks; encourage collaboration and shared knowledge.
